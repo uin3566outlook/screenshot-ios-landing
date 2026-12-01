@@ -108,7 +108,13 @@
     "打开高清首页截图": "Open full-resolution home screen image",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "ClipShare home screen with capture, crop, and share guidance, Quick Capture setup, a sample, Photos, camera, and Paste & Edit",
     "打开高清编辑器截图": "Open full-resolution editor image",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ClipShare editor with crop, annotation, Save to Photos, and share actions"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ClipShare editor with crop, annotation, Save to Photos, and share actions",
+    "已适配 iPhone Duo": "Optimized for iPhone Duo",
+    "展开，空间更大。": "Unfold more room to create.",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "From the outer display to the unfolded screen, ClipShare adapts its layout so you can keep cropping, marking up and sharing.",
+    "iPhone Duo 展开后的摘享编辑器画面": "ClipShare editor on the unfolded iPhone Duo display",
+    "展开内屏，编辑画面更宽敞。": "Open the inner display for more editing space.",
+    "合上外屏，随手继续编辑。": "Close it and keep editing on the outer display."
   },
   "zh-Hant": {
     "最近摘图，桌面一点即达。": "最近摘圖，桌面一點即達。",
@@ -201,7 +207,13 @@
     "打开高清首页截图": "開啟高解析度首頁截圖",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "摘享首頁：截圖、框選與分享流程，極速截圖設定、範例、照片、拍照和貼上編輯入口",
     "打开高清编辑器截图": "開啟高解析度編輯器截圖",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "摘享編輯器：原圖裁剪、標註、儲存至相簿與分享操作"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "摘享編輯器：原圖裁剪、標註、儲存至相簿與分享操作",
+    "已适配 iPhone Duo": "已適配 iPhone Duo",
+    "展开，空间更大。": "展開，空間更大。",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "從外螢幕到展開的大螢幕，摘享會隨螢幕調整版面，讓你繼續裁切、標註和分享。",
+    "iPhone Duo 展开后的摘享编辑器画面": "iPhone Duo 展開後的摘享編輯器畫面",
+    "展开内屏，编辑画面更宽敞。": "展開內螢幕，編輯空間更寬敞。",
+    "合上外屏，随手继续编辑。": "合上外螢幕，隨手繼續編輯。"
   },
   "ja": {
     "最近摘图，桌面一点即达。": "最近の書き出しを、ホーム画面から。",
@@ -294,7 +306,13 @@
     "打开高清首页截图": "ホーム画面を高解像度で開く",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "ClipShare のホーム画面：撮影・切り取り・共有の案内、クイック撮影の設定、サンプル、写真、カメラ、貼り付けて編集の各入口",
     "打开高清编辑器截图": "エディタ画面を高解像度で開く",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ClipShare のエディタ：切り取り、注釈、写真への保存、共有"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ClipShare のエディタ：切り取り、注釈、写真への保存、共有",
+    "已适配 iPhone Duo": "iPhone Duo に対応",
+    "展开，空间更大。": "広げれば、もっと広く。",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "外側の画面から開いた大画面まで、ClipShare のレイアウトが画面に合わせて変わります。切り取り、注釈、共有をそのまま続けられます。",
+    "iPhone Duo 展开后的摘享编辑器画面": "開いた iPhone Duo の画面に表示された ClipShare エディタ",
+    "展开内屏，编辑画面更宽敞。": "内側の画面を開いて、広々と編集。",
+    "合上外屏，随手继续编辑。": "閉じても外側の画面で編集を続けられます。"
   },
   "ko": {
     "最近摘图，桌面一点即达。": "최근 내보낸 이미지를 홈 화면에서.",
@@ -387,7 +405,13 @@
     "打开高清首页截图": "홈 화면 고해상도 이미지 열기",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "ClipShare 홈 화면: 캡처·자르기·공유 안내, 빠른 캡처 설정, 샘플, 사진, 카메라, 붙여넣기 편집",
     "打开高清编辑器截图": "편집기 고해상도 이미지 열기",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ClipShare 편집기: 자르기, 표시, 사진에 저장, 공유"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ClipShare 편집기: 자르기, 표시, 사진에 저장, 공유",
+    "已适配 iPhone Duo": "iPhone Duo 지원",
+    "展开，空间更大。": "펼치면 더 넓게.",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "외부 화면에서 펼친 대화면까지 ClipShare가 화면에 맞게 조정되어 자르기, 표시, 공유를 이어갈 수 있습니다.",
+    "iPhone Duo 展开后的摘享编辑器画面": "펼친 iPhone Duo 화면의 ClipShare 편집기",
+    "展开内屏，编辑画面更宽敞。": "내부 화면을 펼쳐 더 넓게 편집하세요.",
+    "合上外屏，随手继续编辑。": "닫은 후에도 외부 화면에서 편집을 이어가세요."
   },
   "id": {
     "最近摘图，桌面一点即达。": "Ekspor terbaru dalam sekali ketuk.",
@@ -480,7 +504,13 @@
     "打开高清首页截图": "Buka gambar beranda resolusi penuh",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "Beranda ClipShare dengan panduan tangkap, potong, dan berbagi, pengaturan Tangkap Cepat, contoh, Foto, kamera, serta Tempel & Edit",
     "打开高清编辑器截图": "Buka gambar editor resolusi penuh",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Editor ClipShare dengan potong, anotasi, Simpan ke Foto, dan Bagikan"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Editor ClipShare dengan potong, anotasi, Simpan ke Foto, dan Bagikan",
+    "已适配 iPhone Duo": "Mendukung iPhone Duo",
+    "展开，空间更大。": "Buka untuk ruang lebih luas.",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "Dari layar luar hingga layar terbuka, tata letak ClipShare menyesuaikan agar Anda dapat terus memotong, memberi anotasi, dan berbagi.",
+    "iPhone Duo 展开后的摘享编辑器画面": "Editor ClipShare pada layar iPhone Duo yang terbuka",
+    "展开内屏，编辑画面更宽敞。": "Buka layar dalam untuk ruang edit lebih luas.",
+    "合上外屏，随手继续编辑。": "Tutup dan lanjutkan mengedit di layar luar."
   },
   "th": {
     "最近摘图，桌面一点即达。": "เปิดรูปที่ส่งออกล่าสุดได้จากหน้าจอโฮม",
@@ -573,7 +603,13 @@
     "打开高清首页截图": "เปิดภาพหน้าหลักเต็มความละเอียด",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "หน้าหลัก ClipShare พร้อมคำแนะนำจับภาพ ครอบตัด แชร์ ตั้งค่าจับภาพด่วน ตัวอย่าง รูปภาพ กล้อง และวางและแก้ไข",
     "打开高清编辑器截图": "เปิดภาพตัวแก้ไขเต็มความละเอียด",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ตัวแก้ไข ClipShare พร้อมครอบตัด คำอธิบาย บันทึกในรูปภาพ และแชร์"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ตัวแก้ไข ClipShare พร้อมครอบตัด คำอธิบาย บันทึกในรูปภาพ และแชร์",
+    "已适配 iPhone Duo": "รองรับ iPhone Duo",
+    "展开，空间更大。": "กางออกเพื่อพื้นที่ที่มากขึ้น",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "ตั้งแต่หน้าจอด้านนอกจนถึงหน้าจอใหญ่เมื่อกางออก ClipShare จะปรับเค้าโครงให้คุณครอบตัด ใส่คำอธิบาย และแชร์ต่อได้",
+    "iPhone Duo 展开后的摘享编辑器画面": "หน้าจอแก้ไข ClipShare บน iPhone Duo ที่กางออก",
+    "展开内屏，编辑画面更宽敞。": "กางหน้าจอด้านในเพื่อพื้นที่แก้ไขที่กว้างขึ้น",
+    "合上外屏，随手继续编辑。": "พับปิดแล้วแก้ไขต่อบนหน้าจอด้านนอก"
   },
   "ar": {
     "最近摘图，桌面一点即达。": "آخر الصور المصدّرة على شاشتك الرئيسية.",
@@ -666,7 +702,13 @@
     "打开高清首页截图": "فتح صورة الشاشة الرئيسية بالدقة الكاملة",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "شاشة ClipShare الرئيسية مع إرشادات الالتقاط والاقتصاص والمشاركة وإعداد الالتقاط السريع والمثال والصور والكاميرا واللصق والتعديل",
     "打开高清编辑器截图": "فتح صورة المحرر بالدقة الكاملة",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "محرر ClipShare مع الاقتصاص والتعليقات والحفظ في الصور والمشاركة"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "محرر ClipShare مع الاقتصاص والتعليقات والحفظ في الصور والمشاركة",
+    "已适配 iPhone Duo": "يدعم iPhone Duo",
+    "展开，空间更大。": "افتح الشاشة لمساحة أكبر.",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "من الشاشة الخارجية إلى الشاشة الكبيرة المفتوحة، يتكيف تخطيط ClipShare لتواصل القص والتعليق والمشاركة.",
+    "iPhone Duo 展开后的摘享编辑器画面": "محرر ClipShare على شاشة iPhone Duo المفتوحة",
+    "展开内屏，编辑画面更宽敞。": "افتح الشاشة الداخلية لمساحة تحرير أوسع.",
+    "合上外屏，随手继续编辑。": "أغلق الجهاز وتابع التحرير على الشاشة الخارجية."
   },
   "es": {
     "最近摘图，桌面一点即达。": "Tus últimas exportaciones, a un toque.",
@@ -759,7 +801,13 @@
     "打开高清首页截图": "Abrir imagen de inicio a resolución completa",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "Inicio de ClipShare con guía de captura, recorte y envío, configuración rápida, ejemplo, Fotos, cámara y Pegar y editar",
     "打开高清编辑器截图": "Abrir imagen del editor a resolución completa",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Editor de ClipShare con recorte, anotaciones, Guardar en Fotos y compartir"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Editor de ClipShare con recorte, anotaciones, Guardar en Fotos y compartir",
+    "已适配 iPhone Duo": "Compatible con iPhone Duo",
+    "展开，空间更大。": "Despliega más espacio.",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "De la pantalla exterior a la pantalla desplegada, ClipShare adapta su diseño para que sigas recortando, anotando y compartiendo.",
+    "iPhone Duo 展开后的摘享编辑器画面": "Editor de ClipShare en la pantalla desplegada del iPhone Duo",
+    "展开内屏，编辑画面更宽敞。": "Abre la pantalla interior para editar con más espacio.",
+    "合上外屏，随手继续编辑。": "Ciérralo y sigue editando en la pantalla exterior."
   },
   "fr": {
     "最近摘图，桌面一点即达。": "Vos derniers exports, à portée de main.",
@@ -852,7 +900,13 @@
     "打开高清首页截图": "Ouvrir l’image d’accueil en pleine résolution",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "Accueil ClipShare avec guide de capture, recadrage et partage, configuration rapide, exemple, Photos, caméra et Coller et modifier",
     "打开高清编辑器截图": "Ouvrir l’image de l’éditeur en pleine résolution",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Éditeur ClipShare avec recadrage, annotations, enregistrement dans Photos et partage"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Éditeur ClipShare avec recadrage, annotations, enregistrement dans Photos et partage",
+    "已适配 iPhone Duo": "Compatible avec iPhone Duo",
+    "展开，空间更大。": "Déployez plus d’espace.",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "De l’écran extérieur à l’écran déplié, ClipShare adapte sa disposition pour continuer à recadrer, annoter et partager.",
+    "iPhone Duo 展开后的摘享编辑器画面": "Éditeur ClipShare sur l’écran déplié de l’iPhone Duo",
+    "展开内屏，编辑画面更宽敞。": "Dépliez l’écran intérieur pour profiter de plus d’espace.",
+    "合上外屏，随手继续编辑。": "Refermez et poursuivez sur l’écran extérieur."
   },
   "de": {
     "最近摘图，桌面一点即达。": "Letzte Exporte direkt auf dem Home-Bildschirm.",
@@ -945,7 +999,13 @@
     "打开高清首页截图": "Startseitenbild in voller Auflösung öffnen",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "ClipShare-Startseite mit Aufnahme-, Zuschnitt- und Teilen-Hilfe, Schnellaufnahme, Beispiel, Fotos, Kamera und Einfügen & bearbeiten",
     "打开高清编辑器截图": "Editorbild in voller Auflösung öffnen",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ClipShare-Editor mit Zuschneiden, Anmerkungen, In Fotos sichern und Teilen"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "ClipShare-Editor mit Zuschneiden, Anmerkungen, In Fotos sichern und Teilen",
+    "已适配 iPhone Duo": "Für iPhone Duo optimiert",
+    "展开，空间更大。": "Aufklappen. Mehr Platz.",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "Vom Außendisplay bis zum aufgeklappten Bildschirm passt ClipShare das Layout an, damit du weiter zuschneiden, markieren und teilen kannst.",
+    "iPhone Duo 展开后的摘享编辑器画面": "ClipShare-Editor auf dem aufgeklappten iPhone Duo",
+    "展开内屏，编辑画面更宽敞。": "Öffne das Innendisplay für mehr Platz zum Bearbeiten.",
+    "合上外屏，随手继续编辑。": "Klappe es zu und bearbeite auf dem Außendisplay weiter."
   },
   "pt-BR": {
     "最近摘图，桌面一点即达。": "Suas últimas exportações, a um toque.",
@@ -1038,7 +1098,13 @@
     "打开高清首页截图": "Abrir imagem inicial em resolução total",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "Início do ClipShare com guia de captura, recorte e compartilhamento, configuração rápida, exemplo, Fotos, câmera e Colar e editar",
     "打开高清编辑器截图": "Abrir imagem do editor em resolução total",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Editor do ClipShare com recorte, anotações, Salvar no Fotos e compartilhar"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Editor do ClipShare com recorte, anotações, Salvar no Fotos e compartilhar",
+    "已适配 iPhone Duo": "Compatível com iPhone Duo",
+    "展开，空间更大。": "Abra espaço para criar.",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "Da tela externa à tela aberta, o ClipShare ajusta o layout para você continuar recortando, anotando e compartilhando.",
+    "iPhone Duo 展开后的摘享编辑器画面": "Editor do ClipShare na tela aberta do iPhone Duo",
+    "展开内屏，编辑画面更宽敞。": "Abra a tela interna para ter mais espaço para editar.",
+    "合上外屏，随手继续编辑。": "Feche e continue editando na tela externa."
   },
   "it": {
     "最近摘图，桌面一点即达。": "Le ultime esportazioni, a portata di tap.",
@@ -1131,7 +1197,13 @@
     "打开高清首页截图": "Apri immagine iniziale a risoluzione completa",
     "摘享首页：截图、框选与分享流程，极速截图设置、示例、照片、拍照和粘贴编辑入口": "Home di ClipShare con guida ad acquisizione, ritaglio e condivisione, configurazione rapida, esempio, Foto, fotocamera e Incolla e modifica",
     "打开高清编辑器截图": "Apri immagine dell’editor a risoluzione completa",
-    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Editor ClipShare con ritaglio, annotazioni, Salva in Foto e condivisione"
+    "摘享编辑器：原图裁剪、标注、保存到相册与分享操作": "Editor ClipShare con ritaglio, annotazioni, Salva in Foto e condivisione",
+    "已适配 iPhone Duo": "Compatibile con iPhone Duo",
+    "展开，空间更大。": "Apri più spazio.",
+    "从外屏到展开的大屏，摘享会随屏幕调整布局，让你继续裁剪、标注和分享。": "Dallo schermo esterno a quello aperto, ClipShare adatta il layout per continuare a ritagliare, annotare e condividere.",
+    "iPhone Duo 展开后的摘享编辑器画面": "Editor di ClipShare sullo schermo aperto di iPhone Duo",
+    "展开内屏，编辑画面更宽敞。": "Apri lo schermo interno per avere più spazio.",
+    "合上外屏，随手继续编辑。": "Chiudi e continua a modificare sullo schermo esterno."
   }
 };
   const titles = {
