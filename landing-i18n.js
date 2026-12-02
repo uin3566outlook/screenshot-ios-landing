@@ -1609,80 +1609,10 @@
   }
   const promoVideo = document.querySelector("[data-promo-video]");
   const releasedLanguages = window.clipshareReleasedLanguages || ["zh-Hans", "zh-Hant", "en"];
-  const soundButton = document.querySelector("[data-promo-sound]");
   const languageSelect = document.querySelector("[data-language-select]");
   for (const option of Array.from(languageSelect.options)) {
     if (!releasedLanguages.includes(option.value)) option.remove();
   }
-  const soundLabels = {
-  "en": [
-    "Turn sound on",
-    "Turn sound off"
-  ],
-  "ja": [
-    "サウンドをオン",
-    "サウンドをオフ"
-  ],
-  "ko": [
-    "소리 켜기",
-    "소리 끄기"
-  ],
-  "id": [
-    "Aktifkan suara",
-    "Matikan suara"
-  ],
-  "th": [
-    "เปิดเสียง",
-    "ปิดเสียง"
-  ],
-  "ar": [
-    "تشغيل الصوت",
-    "إيقاف الصوت"
-  ],
-  "es": [
-    "Activar sonido",
-    "Desactivar sonido"
-  ],
-  "fr": [
-    "Activer le son",
-    "Désactiver le son"
-  ],
-  "de": [
-    "Ton einschalten",
-    "Ton ausschalten"
-  ],
-  "pt-BR": [
-    "Ativar som",
-    "Desativar som"
-  ],
-  "it": [
-    "Attiva audio",
-    "Disattiva audio"
-  ],
-  "zh-Hans": [
-    "开启声音",
-    "关闭声音"
-  ],
-  "zh-Hant": [
-    "開啟聲音",
-    "關閉聲音"
-  ]
-};
-  const renderSoundButton = (language) => {
-    const soundOn = !promoVideo.muted;
-    const label = soundLabels[language][soundOn ? 1 : 0];
-    soundButton.querySelector("[data-sound-label]").textContent = label;
-    soundButton.setAttribute("aria-label", label);
-    soundButton.setAttribute("aria-pressed", String(soundOn));
-  };
-
-  soundButton.addEventListener("click", () => {
-    promoVideo.muted = !promoVideo.muted;
-    promoVideo.play().catch(() => {});
-    renderSoundButton(document.documentElement.lang);
-  });
-  promoVideo.addEventListener("volumechange", () => renderSoundButton(document.documentElement.lang));
-
   const textNodes = [];
   const walker = document.createTreeWalker(document.body, NodeFilter.SHOW_TEXT);
   while (walker.nextNode()) {
@@ -1761,7 +1691,6 @@
     for (const track of promoVideo.textTracks) {
       track.mode = track.language === language ? "showing" : "disabled";
     }
-    renderSoundButton(language);
     const requestedLanguage = new URLSearchParams(location.search).get("lang");
     if (remember || (requestedLanguage && requestedLanguage !== language)) {
       const url = new URL(location.href);
@@ -1773,5 +1702,4 @@
   languageSelect.addEventListener("change", () => render(languageSelect.value, true));
   render(initialLanguage(), false);
   document.documentElement.classList.add("i18n-ready");
-  promoVideo.play().catch(() => {});
 })();
