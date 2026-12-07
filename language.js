@@ -5,7 +5,6 @@
   const [mobileVideo, desktopVideo] = video.querySelectorAll("source");
   const mobile = window.matchMedia("(max-width: 540px)");
   const preferenceKey = "clipshare.landing.language";
-  const legalBase = "https://uin3566outlook.github.io/screenshot-ios-landing/";
   let language = "en";
 
   const mediaURL = (file) => `media/${language}/${file}`;
@@ -68,7 +67,7 @@
     }
     for (const element of document.querySelectorAll("[data-legal]")) {
       const suffix = language === "en" ? "" : "-" + language;
-      element.href = `${legalBase}${element.dataset.legal}${suffix}.html`;
+      element.href = `${element.dataset.legal}${suffix}.html`;
     }
 
     const playButton = document.querySelector(".toggle-play");
