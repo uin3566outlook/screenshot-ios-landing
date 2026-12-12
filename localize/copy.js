@@ -57,8 +57,10 @@ const clipShareLocales = {
       "Demo chapters"
     ],
     "chapters": [
-      "Shortcuts",
+      "Capture",
       "Crop",
+      "Mosaic",
+      "Arrow",
       "Favorites",
       "Share",
       "Widgets"
@@ -172,10 +174,12 @@ const clipShareLocales = {
       "跳到演示片段"
     ],
     "chapters": [
-      "快捷指令",
-      "双指裁剪",
-      "切换收藏",
-      "直接分享",
+      "截图",
+      "裁剪",
+      "打码",
+      "箭头",
+      "收藏",
+      "分享",
       "小组件"
     ],
     "film": [
@@ -287,10 +291,12 @@ const clipShareLocales = {
       "跳到示範片段"
     ],
     "chapters": [
-      "捷徑",
-      "雙指裁切",
-      "切換收藏",
-      "直接分享",
+      "截圖",
+      "裁切",
+      "馬賽克",
+      "箭頭",
+      "收藏",
+      "分享",
       "小工具"
     ],
     "film": [
@@ -402,8 +408,10 @@ const clipShareLocales = {
       "デモのチャプター"
     ],
     "chapters": [
-      "ショートカット",
-      "切り抜き",
+      "撮影",
+      "切り取り",
+      "モザイク",
+      "矢印",
       "お気に入り",
       "共有",
       "ウィジェット"
@@ -517,8 +525,10 @@ const clipShareLocales = {
       "영상 구간"
     ],
     "chapters": [
-      "단축어",
+      "캡처",
       "자르기",
+      "모자이크",
+      "화살표",
       "즐겨찾기",
       "공유",
       "위젯"
@@ -632,8 +642,10 @@ const clipShareLocales = {
       "Bab demo"
     ],
     "chapters": [
-      "Pintasan",
-      "Potong",
+      "Tangkap",
+      "Pangkas",
+      "Mosaik",
+      "Panah",
       "Favorit",
       "Bagikan",
       "Widget"
@@ -747,9 +759,11 @@ const clipShareLocales = {
       "ช่วงของเดโม"
     ],
     "chapters": [
-      "คำสั่งลัด",
+      "จับภาพ",
       "ครอบตัด",
-      "โปรด",
+      "โมเสก",
+      "ลูกศร",
+      "รายการโปรด",
       "แชร์",
       "วิดเจ็ต"
     ],
@@ -862,8 +876,10 @@ const clipShareLocales = {
       "فصول العرض"
     ],
     "chapters": [
-      "الاختصارات",
-      "القصّ",
+      "التقاط",
+      "قصّ",
+      "تمويه",
+      "سهم",
       "المفضلة",
       "مشاركة",
       "الأدوات"
@@ -977,8 +993,10 @@ const clipShareLocales = {
       "Capítulos de la demo"
     ],
     "chapters": [
-      "Atajos",
+      "Captura",
       "Recorte",
+      "Mosaico",
+      "Flecha",
       "Favoritos",
       "Compartir",
       "Widgets"
@@ -1092,8 +1110,10 @@ const clipShareLocales = {
       "Chapitres de la démo"
     ],
     "chapters": [
-      "Raccourcis",
-      "Recadrer",
+      "Capture",
+      "Recadrage",
+      "Mosaïque",
+      "Flèche",
       "Favoris",
       "Partager",
       "Widgets"
@@ -1207,8 +1227,10 @@ const clipShareLocales = {
       "Demo-Kapitel"
     ],
     "chapters": [
-      "Kurzbefehl",
+      "Aufnahme",
       "Zuschnitt",
+      "Mosaik",
+      "Pfeil",
       "Favoriten",
       "Teilen",
       "Widgets"
@@ -1322,8 +1344,10 @@ const clipShareLocales = {
       "Capítulos da demonstração"
     ],
     "chapters": [
-      "Atalhos",
+      "Captura",
       "Recorte",
+      "Mosaico",
+      "Seta",
       "Favoritos",
       "Compartilhar",
       "Widgets"
@@ -1437,8 +1461,10 @@ const clipShareLocales = {
       "Capitoli della demo"
     ],
     "chapters": [
-      "Comandi",
+      "Cattura",
       "Ritaglio",
+      "Mosaico",
+      "Freccia",
       "Preferiti",
       "Condividi",
       "Widget"

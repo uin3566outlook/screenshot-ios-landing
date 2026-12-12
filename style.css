@@ -461,7 +461,7 @@ section[id] { scroll-margin-top: 20px; }
 }
 @media (max-width: 540px) {
   .film video { aspect-ratio: 4 / 5; }
-  .chapters { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 2px; }
+  .chapters { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2px; }
   .chapters button {
     padding-inline: 2px;
     font-size: clamp(.72rem, 3.35vw, .875rem);

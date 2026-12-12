@@ -2,15 +2,24 @@
   const root = document.documentElement;
   const picker = document.querySelector(".language-select");
   const video = document.querySelector("video");
-  const [mobileVideo, desktopVideo] = video.querySelectorAll("source");
   const mobile = window.matchMedia("(max-width: 540px)");
   const preferenceKey = "clipshare.landing.language";
   let language = "en";
 
   const mediaURL = (file) => `media/${language}/${file}`;
-  const updatePoster = () => { video.poster = mediaURL(mobile.matches ? "poster-mobile.webp" : "poster.webp"); };
-  updatePoster();
-  mobile.addEventListener("change", updatePoster);
+  const demoVersion = "?v=demo-highlights-1";
+  function updateDemo({ preservePlayback = false } = {}) {
+    const time = preservePlayback ? video.currentTime : 0;
+    const wasPlaying = preservePlayback && !video.paused;
+    const suffix = mobile.matches ? "-mobile" : "";
+    video.poster = mediaURL(`poster${suffix}.webp`) + demoVersion;
+    const source = new URL(mediaURL(`demo${suffix}.mp4`) + demoVersion, location.href).href;
+    if (video.src === source) return;
+    video.src = source;
+    if (time > 0) video.currentTime = time;
+    if (wasPlaying) video.play().catch(() => {});
+  }
+  mobile.addEventListener("change", () => updateDemo({ preservePlayback: true }));
 
   function readPreference() {
     try {
@@ -78,11 +87,8 @@
       for (const image of document.querySelectorAll("[data-local-media]")) {
         image.src = mediaURL(image.dataset.localMedia + ".webp");
       }
-      updatePoster();
-      mobileVideo.src = mediaURL("demo-mobile.mp4");
-      desktopVideo.src = mediaURL("demo.mp4");
-      video.load();
     }
+    updateDemo();
     document.dispatchEvent(new Event("clipshare-language"));
   }
 

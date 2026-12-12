@@ -5,9 +5,6 @@ const playButton = document.querySelector(".toggle-play");
 const soundButton = document.querySelector(".toggle-sound");
 const fullscreenButton = document.querySelector(".fullscreen");
 const progress = document.querySelector(".progress");
-if (!document.querySelector(".language-select") && window.matchMedia("(max-width: 540px)").matches) {
-  video.poster = "hd-mobile-poster.jpg";
-}
 let pendingChapter;
 
 const favoritePicker = document.querySelector(".favorite-picker");
@@ -86,7 +83,11 @@ video.addEventListener("emptied", () => {
   syncButtons();
   syncChapters();
 });
-document.addEventListener("clipshare-language", syncButtons);
+document.addEventListener("clipshare-language", () => {
+  pendingChapter = undefined;
+  syncButtons();
+  syncChapters();
+});
 
 consoleBar.hidden = false;
 video.controls = false;
