@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#faf7ef">
-  <meta name="description" content="Save a crop once, then apply it in a tap.">
+  <meta name="theme-color" content="#fcfbf7">
+  <meta name="description" content="Crop, mask and mark up iPhone screenshots. Share with Quick Capture without saving to Photos.">
   <meta property="og:title" content="ClipShare · 摘享" />
   <meta property="og:description" content="Crop a screenshot, mark what matters, and send it. 在 iPhone 上裁切截圖、標出重點，直接分享。" />
   <meta property="og:type" content="website" />
@@ -19,17 +19,25 @@
   <link rel="apple-touch-icon" href="assets/app-icon-008ab77b.png" />
   <title>ClipShare · Share the point.</title>
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css?v=demo-highlights-1">
-  <script src="player.js?v=demo-highlights-1" defer></script>
-  <script src="localize/copy.js?v=demo-highlights-1" defer></script>
-  <script src="language.js?v=demo-highlights-1" defer></script>
+  <link rel="stylesheet" href="style.css?v=focus-1">
+  <script src="player.js?v=focus-1" defer></script>
+  <script src="localize/copy.js?v=focus-1" defer></script>
+  <script src="localize/details.js?v=focus-1" defer></script>
+  <script src="language.js?v=focus-1" defer></script>
+  <noscript><style>.menu-button,.locale,.chapters,.demo-intro p{display:none!important}.art{margin-bottom:30px}</style></noscript>
 </head>
-<body>
-  <header id="top" class="shell header">
-    <a class="brand" href="#main"><img src="icon.png" width="34" height="34" alt=""><span data-i18n="brand">ClipShare</span></a>
-    <nav aria-label="Page navigation" data-i18n-label="nav">
-      <a class="nav-features" href="#favorites" data-i18n="features">Features</a>
-      <select class="language-select" aria-label="Choose language" disabled>
+<body id="top">
+  <header class="bar">
+    <div class="shell header">
+      <a class="brand" href="#main"><img src="icon.png" width="34" height="34" alt=""><span data-i18n="brand">ClipShare</span></a>
+      <nav data-i18n-label="nav" aria-label="Page navigation" id="navigation">
+        <a href="#demo" data-i18n="more.video">Demo</a>
+        <a href="#features" data-i18n="features">Features</a>
+        <a href="#faq" data-i18n="more.faq">FAQ</a>
+      </nav>
+      <div class="utilities">
+        <label class="locale"><i class="ic Globe" aria-hidden="true"></i><span id="selected-language" aria-hidden="true">English</span><i class="ic ChevronDown" aria-hidden="true"></i>
+          <select class="language-select" aria-label="Choose language" disabled>
         <option value="en" lang="en">English</option>
         <option value="zh-Hans" lang="zh-Hans">简体中文</option>
         <option value="zh-Hant" lang="zh-Hant">繁體中文</option>
@@ -44,95 +52,49 @@
         <option value="pt-BR" lang="pt-BR">Português (Brasil)</option>
         <option value="it" lang="it">Italiano</option>
       </select>
-    </nav>
-  </header>
-
-  <main id="main">
-    <section class="shell hero" aria-labelledby="title">
-      <div class="intro">
-        <h1 id="title"><span data-i18n="hero.0">Capture.</span> <em data-i18n="hero.1">Share the point.</em></h1>
-        <p data-i18n="hero.2">Save a crop once, then apply it in a tap.</p>
-        <div class="hero-actions">
-          <a class="button" href="https://apps.apple.com/app/id6819757436" data-i18n="download">Download on the App Store</a>
-          <a class="watch-link" href="#demo"><span class="play-icon" aria-hidden="true"></span><span data-i18n="watch">Watch the 16-sec demo</span></a>
-        </div>
-        <p class="compatibility" data-i18n="duo">Compatible with iPhone Duo</p>
+        </label>
+        <a class="button compact" href="https://apps.apple.com/app/id6819757436"><i class="ic Download" aria-hidden="true"></i><span data-i18n="more.free">Get for free</span></a>
+        <button class="menu-button" aria-controls="navigation" aria-expanded="false" data-i18n-label="nav" aria-label="Page navigation"><i class="ic Menu" aria-hidden="true"></i><i class="ic X" aria-hidden="true"></i></button>
       </div>
-      <div class="hero-art">
-        <img data-local-media="hero" src="media/en/hero.webp" width="1440" height="1240" fetchpriority="high" data-i18n-alt="heroAlt" alt="Crop editor and a close-up of three saved favorites">
+    </div>
+  </header>
+  <main id="main">
+    <section class="hero" aria-labelledby="title">
+      <div class="shell hero-layout">
+        <div class="intro">
+          <h1 id="title"><span data-i18n="hero.0">Capture.</span> <em data-i18n="hero.1">Share the point.</em></h1>
+          <p class="lead" data-i18n="more.intro">Crop, mask and mark up iPhone screenshots. Share with Quick Capture without saving to Photos.</p>
+          <div class="hero-actions">
+            <a class="button primary" data-i18n-label="download" href="https://apps.apple.com/app/id6819757436"><i class="ic Apple" aria-hidden="true"></i><span data-i18n="download">Download on the App Store</span><span class="short" aria-hidden="true">App Store</span></a>
+            <a class="button secondary" href="#demo" data-i18n-label="watch"><i class="ic Play" aria-hidden="true"></i><span data-i18n="more.shortWatch">16-sec demo</span></a>
+          </div>
+          <div class="compatibility"><i class="ic Smartphone" aria-hidden="true"></i><bdi>iOS 17+</bdi><span data-i18n="duo">Compatible with iPhone Duo</span><span data-i18n="more.account">No sign-up</span></div>
+        </div>
+        <div class="tryout" data-active="top">
+          <div class="art" id="favorite-preview" dir="ltr">
+            <div class="phone">
+              <img data-local-media="order" src="media/en/order.webp" width="851" height="1848" alt="" fetchpriority="high">
+              <div class="focus-window"></div>
+            </div>
+            <div class="result" aria-live="polite" aria-atomic="true">
+              <div class="clipping"><img data-local-media="order" src="media/en/order.webp" width="851" height="1848" alt="Pickup details" fetchpriority="high"></div>
+              <span class="grip nw"></span><span class="grip ne"></span><span class="grip sw"></span><span class="grip se"></span>
+            </div>
+          </div>
+          <div class="favorite-picker" role="group" aria-label="Favorites" data-i18n-label="favorite.0" hidden>
+            <button type="button" data-favorite="top" aria-controls="favorite-preview" aria-pressed="true"><i class="ic TicketCheck" aria-hidden="true"></i><span data-i18n="more.picks.0">Pickup info</span></button>
+            <button type="button" data-favorite="items" aria-controls="favorite-preview" aria-pressed="false"><i class="ic Coffee" aria-hidden="true"></i><span data-i18n="more.picks.1">Items</span></button>
+            <button type="button" data-favorite="bottom" aria-controls="favorite-preview" aria-pressed="false"><i class="ic ReceiptText" aria-hidden="true"></i><span data-i18n="more.picks.2">Payment</span></button>
+          </div>
+        </div>
       </div>
     </section>
 
-    <div id="features" class="shell features">
-      <section id="favorites" class="favorites" aria-labelledby="favorites-title">
-        <div class="feature-copy">
-          <p class="feature-label"><span aria-hidden="true">★</span> <span data-i18n="favorite.0">Favorites</span></p>
-          <h2 id="favorites-title"><span data-i18n="favorite.1">Crop once.</span> <span data-i18n="favorite.2">Reuse it next time.</span></h2>
-          <p data-i18n="favorite.3">Apply saved crops and annotations to screenshots of the same size.</p>
-          <div class="favorite-picker" role="group" aria-label="Favorites" data-i18n-label="favorite.0" hidden>
-            <button type="button" data-favorite="top" aria-controls="favorite-preview" aria-pressed="true" data-i18n="choices.0">Top</button>
-            <button type="button" data-favorite="items" aria-controls="favorite-preview" aria-pressed="false" data-i18n="choices.1">Items</button>
-            <button type="button" data-favorite="bottom" aria-controls="favorite-preview" aria-pressed="false" data-i18n="choices.2">Payment</button>
-          </div>
-        </div>
-        <div class="favorite-stage" id="favorite-preview">
-          <img data-preview="top" data-local-media="favorite-top" src="media/en/favorite-top.webp" width="960" height="1107" decoding="async" data-i18n-alt="favoriteAlt.0" alt="Favorites rail with top crop selected">
-          <img data-preview="items" data-local-media="favorite-items" src="media/en/favorite-items.webp" width="960" height="1107" loading="lazy" decoding="async" data-i18n-alt="favoriteAlt.1" alt="Favorites rail with items crop selected" hidden>
-          <img data-preview="bottom" data-local-media="favorite-bottom" src="media/en/favorite-bottom.webp" width="960" height="1107" loading="lazy" decoding="async" data-i18n-alt="favoriteAlt.2" alt="Favorites rail with payment crop selected" hidden>
-        </div>
-      </section>
-
-      <div class="detail-grid capture-grid">
-        <section class="detail crop-detail" aria-labelledby="crop-title">
-          <div class="feature-copy">
-            <p class="feature-label" data-i18n="crop.0">Two-finger crop</p>
-            <h2 id="crop-title"><span data-i18n="crop.1">Pinch diagonally.</span> <span data-i18n="crop.2">Resize both ways.</span></h2>
-          </div>
-          <div class="detail-art crop-pair">
-            <figure>
-              <img data-local-media="crop-before" src="media/en/crop-before.webp" width="640" height="929" loading="lazy" decoding="async" data-i18n-alt="cropAlt.0" alt="The crop frame begins at full width and height">
-              <figcaption data-i18n="crop.3">Before</figcaption>
-            </figure>
-            <span class="crop-arrow" aria-hidden="true">→</span>
-            <figure>
-              <img data-local-media="crop-after" src="media/en/crop-after.webp" width="640" height="929" loading="lazy" decoding="async" data-i18n-alt="cropAlt.1" alt="The crop frame shrinks in both directions">
-              <figcaption data-i18n="crop.4">After</figcaption>
-            </figure>
-          </div>
-        </section>
-        <section class="detail shortcut-detail" aria-labelledby="shortcut-title">
-          <div class="feature-copy">
-            <p class="feature-label" data-i18n="shortcut.0">Shortcuts</p>
-            <h2 id="shortcut-title"><span data-i18n="shortcut.1">Tap or hold.</span> <span data-i18n="shortcut.2">Capture right away.</span></h2>
-          </div>
-          <div class="detail-art shortcut-stage">
-            <img data-local-media="shortcut" src="media/en/shortcut.webp" width="920" height="585" loading="lazy" decoding="async" data-i18n-alt="shortcut.3" alt="Back Tap · Hold the Action button">
-          </div>
-          <p class="shortcut-caption" data-i18n="shortcut.3">Back Tap · Hold the Action button</p>
-        </section>
-      </div>
-
-      <section class="share-panel" aria-labelledby="share-title">
-        <span class="share-mark" aria-hidden="true">✓</span>
-        <div>
-          <h2 id="share-title" data-i18n="share.0">Share without saving to Photos.</h2>
-          <p data-i18n="share.1">Share with Quick Capture and the screenshot stays out of Photos.</p>
-        </div>
-      </section>
-    </div>
-
     <section id="demo" class="shell demo" aria-labelledby="demo-title">
-      <h2 id="demo-title" data-i18n="demo">See ClipShare in 16 seconds</h2>
-      <div class="showcase">
-        <div class="film">
-          <video controls muted loop playsinline preload="none" poster="media/en/poster.webp?v=demo-highlights-1" width="1920" height="1200" aria-label="See ClipShare in 16 seconds" data-i18n-label="demo">
-            <source src="media/en/demo-mobile.mp4?v=demo-highlights-1" type="video/mp4" media="(max-width: 540px)">
-            <source src="media/en/demo.mp4?v=demo-highlights-1" type="video/mp4">
-          </video>
-        </div>
-        <div class="progress" aria-hidden="true"></div>
-        <div class="console" hidden>
-          <div class="chapters" role="group" aria-label="Demo chapters" data-i18n-label="player.5">
+      <div class="demo-intro">
+        <h2 id="demo-title" data-i18n="demo">See ClipShare in 16 seconds</h2>
+        <p data-i18n="more.seek">Choose a feature to jump to it.</p>
+        <div class="chapters" role="group" aria-label="Demo chapters" data-i18n-label="player.5">
             <button type="button" data-start="0" aria-current="true" data-i18n="chapters.0">Capture</button>
             <button type="button" data-start="1.88" data-i18n="chapters.1">Crop</button>
             <button type="button" data-start="3.57" data-i18n="chapters.2">Mosaic</button>
@@ -140,47 +102,117 @@
             <button type="button" data-start="6.48" data-i18n="chapters.4">Favorites</button>
             <button type="button" data-start="9.97" data-i18n="chapters.5">Share</button>
             <button type="button" data-start="11.97" data-i18n="chapters.6">Widgets</button>
+            <button type="button" data-start="13.35" data-i18n="more.text">Text</button>
           </div>
-          <div class="controls">
-            <button type="button" class="toggle-play" data-start-label="Play" data-stop-label="Pause">Play</button>
-            <button type="button" class="toggle-sound" data-start-label="Enable sound" data-stop-label="Mute">Enable sound</button>
-            <button type="button" class="fullscreen" hidden data-i18n="player.4">Full screen</button>
-          </div>
+      </div>
+      <div class="showcase">
+        <div class="film">
+          <video controls muted loop playsinline preload="none" poster="media/en/poster.webp?v=demo-highlights-1" width="1920" height="1200" aria-label="See ClipShare in 16 seconds" data-i18n-label="demo">
+            <source src="media/en/demo-mobile.mp4?v=demo-highlights-1" type="video/mp4" media="(max-width: 540px)">
+            <source src="media/en/demo.mp4?v=demo-highlights-1" type="video/mp4">
+          </video>
+        </div>
+        <div class="console" hidden>
+          <button type="button" class="toggle-play" aria-label="Play" data-start-label="Play" data-stop-label="Pause"><i class="ic Play" aria-hidden="true"></i><i class="ic Pause" aria-hidden="true"></i></button>
+          <input type="range" class="progress" value="0" min="0" max="16" step=".05" dir="ltr" aria-label="Seek" data-i18n-label="player.5">
+          <span class="time" dir="ltr">0:00 / 0:16</span>
+          <button type="button" class="toggle-sound" aria-label="Enable sound"><i class="ic VolumeX" aria-hidden="true"></i><i class="ic Volume2" aria-hidden="true"></i></button>
+          <button type="button" class="fullscreen" hidden data-i18n-label="player.4" aria-label="Full screen"><i class="ic Maximize" aria-hidden="true"></i></button>
         </div>
       </div>
     </section>
-
-    <div class="shell detail-grid library">
-      <section id="widgets" class="detail" aria-labelledby="widgets-title">
-        <div class="feature-copy">
-          <p class="feature-label" data-i18n="widget.0">Widgets</p>
-          <h2 id="widgets-title"><span data-i18n="widget.1">Recent exports,</span> <span data-i18n="widget.2">on your Home Screen.</span></h2>
-          <p data-i18n="widget.3">See the latest export or the last three. Tap to keep editing.</p>
-        </div>
-        <div class="detail-art recent-art widget-art">
-          <img class="widget-small" data-local-media="widget-small" src="media/en/widget-small.webp" width="500" height="494" loading="lazy" decoding="async" data-i18n-alt="widgetAlt.0" alt="Small widget with the latest export">
-          <img class="widget-medium" data-local-media="widget-medium" src="media/en/widget-medium.webp" width="1086" height="510" loading="lazy" decoding="async" data-i18n-alt="widgetAlt.1" alt="Medium widget with the latest three exports and a link to local history">
-        </div>
-      </section>
-      <section id="history" class="detail" aria-labelledby="history-title">
-        <div class="feature-copy">
-          <p class="feature-label" data-i18n="history.0">History</p>
-          <h2 id="history-title"><span data-i18n="history.1">Find past exports.</span> <span data-i18n="history.2">Pick up where you left off.</span></h2>
-          <p data-i18n="history.3">Open a saved or shared image from local history to edit or share it again.</p>
-        </div>
-        <div class="detail-art recent-art history-art">
-          <img data-local-media="history" src="media/en/history.webp" width="840" height="1236" loading="lazy" decoding="async" data-i18n-alt="historyAlt" alt="Local history with two columns of saved or shared images">
-        </div>
-      </section>
-    </div>
+    <section id="features" class="shell features" aria-labelledby="features-title">
+      <h2 id="features-title" data-i18n="features">Features</h2>
+      <div class="grid">
+        <article id="shortcuts" class="card shortcut">
+          <div class="feature-copy">
+            <div class="feature-label"><i class="ic ScanLine" aria-hidden="true"></i><span data-i18n="shortcut.0">Shortcuts</span></div>
+            <h3><span data-i18n="shortcut.1">Tap or hold.</span> <span data-i18n="shortcut.2">Capture right away.</span></h3>
+            <p><span data-i18n="shortcut.3">Back Tap · Hold the Action button</span><br><span data-i18n="share.1">Share with Quick Capture and the screenshot stays out of Photos.</span></p>
+          </div>
+          <div class="visual"><img data-local-media="shortcut" src="media/en/shortcut.webp" width="920" height="585" loading="lazy" decoding="async" data-i18n-alt="shortcut.3" alt="Back Tap · Hold the Action button"></div>
+        </article>
+        <article id="cropping" class="card crop">
+          <div class="feature-copy">
+            <div class="feature-label"><i class="ic Crop" aria-hidden="true"></i><span data-i18n="crop.0">Two-finger crop</span></div>
+            <h3><span data-i18n="crop.1">Pinch diagonally.</span> <span data-i18n="crop.2">Resize both ways.</span></h3>
+            <p><span data-i18n="more.pinch">Pinch to adjust the frame and drag the image to line up your shot.</span></p>
+          </div>
+          <div class="visual"><div class="pair"><figure><img data-local-media="crop-before" src="media/en/crop-before.webp" width="640" height="929" loading="lazy" decoding="async" data-i18n-alt="cropAlt.0" alt="The crop frame begins at full width and height"><figcaption><span data-i18n="crop.3">Before</span></figcaption></figure><i class="ic ArrowRight" aria-hidden="true"></i><figure><img data-local-media="crop-after" src="media/en/crop-after.webp" width="640" height="929" loading="lazy" decoding="async" data-i18n-alt="cropAlt.1" alt="The crop frame shrinks in both directions"><figcaption><span data-i18n="crop.4">After</span></figcaption></figure></div></div>
+        </article>
+        <article id="markup" class="card mark">
+          <div class="feature-copy">
+            <div class="feature-label"><i class="ic PencilLine" aria-hidden="true"></i><span data-i18n="more.mark">Markup</span></div>
+            <h3><span data-i18n="more.markTitle">Hide a name. Point to the order number.</span></h3>
+            <p><span data-i18n="more.markBody">Pixelate sensitive details, then add arrows, text or freehand notes.</span></p>
+          </div>
+          <div class="visual"><img data-local-media="editor" src="media/en/editor.webp" width="1024" height="732" alt="Masked name and annotated order number" data-i18n-alt="more.markTitle" loading="lazy"></div>
+        </article>
+        <article id="favorites" class="card save">
+          <div class="feature-copy">
+            <div class="feature-label"><i class="ic Star" aria-hidden="true"></i><span data-i18n="favorite.0">Favorites</span></div>
+            <h3><span data-i18n="favorite.1">Crop once.</span> <span data-i18n="favorite.2">Reuse it next time.</span></h3>
+            <p><span data-i18n="favorite.3">Apply saved crops and annotations to screenshots of the same size.</span></p>
+          </div>
+          <div class="visual"><img data-local-media="hero" src="media/en/hero.webp" width="1440" height="1240" loading="lazy" data-i18n-alt="heroAlt" alt="Crop editor and a close-up of three saved favorites"></div>
+        </article>
+        <article id="widgets" class="card widgets">
+          <div class="feature-copy">
+            <div class="feature-label"><i class="ic PanelsTopLeft" aria-hidden="true"></i><span data-i18n="widget.0">Widgets</span></div>
+            <h3><span data-i18n="widget.1">Recent exports,</span> <span data-i18n="widget.2">on your Home Screen.</span></h3>
+            <p><span data-i18n="widget.3">See the latest export or the last three. Tap to keep editing.</span></p>
+          </div>
+          <div class="visual"><img class="widget-small" data-local-media="widget-small" src="media/en/widget-small.webp" width="500" height="494" loading="lazy" decoding="async" data-i18n-alt="widgetAlt.0" alt="Small widget with the latest export"><img class="widget-medium" data-local-media="widget-medium" src="media/en/widget-medium.webp" width="1086" height="510" loading="lazy" decoding="async" data-i18n-alt="widgetAlt.1" alt="Medium widget with the latest three exports and a link to local history"></div>
+        </article>
+        <article id="history" class="card history">
+          <div class="feature-copy">
+            <div class="feature-label"><i class="ic History" aria-hidden="true"></i><span data-i18n="history.0">History</span></div>
+            <h3><span data-i18n="history.1">Find past exports.</span> <span data-i18n="history.2">Pick up where you left off.</span></h3>
+            <p><span data-i18n="history.3">Open a saved or shared image from local history to edit or share it again.</span></p>
+          </div>
+          <div class="visual"><img data-local-media="history" src="media/en/history.webp" width="840" height="1236" loading="lazy" decoding="async" data-i18n-alt="historyAlt" alt="Local history with two columns of saved or shared images"></div>
+        </article>
+      </div>
+    </section>
+    <section id="faq" class="shell faq" aria-labelledby="faq-title">
+      <div><h2 id="faq-title" data-i18n="more.faq">FAQ</h2>
+        <a class="support-link" data-legal="support" href="support.html"><span data-i18n="support">Support</span><i class="ic ArrowUpRight" aria-hidden="true"></i></a>
+      </div>
+      <div class="questions">
+        <details open>
+          <summary><span data-i18n="more.qa.0.0">Do I need to set up a shortcut?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.0.1">No. Pick an image from Photos, take a photo or paste an image to start editing and sharing.</p>
+        </details>
+        <details>
+          <summary><span data-i18n="more.qa.1.0">How do I set up Quick Capture?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.1.1">In ClipShare, open Settings → Quick Capture. Add the shortcut and run it once to grant permissions. In iPhone Settings, assign it to Back Tap or the Action button on supported models.</p>
+        </details>
+        <details>
+          <summary><span data-i18n="more.qa.2.0">What happens to my screenshots?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.2.1">Quick Capture uses the original temporarily. Sharing does not add it to Photos. Saved or shared results stay in local history. Delete them individually, or let older entries clear automatically when history exceeds 100 MB.</p>
+        </details>
+        <details>
+          <summary><span data-i18n="more.qa.3.0">What’s free and what does Pro add?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.3.1">Basic editing and sharing with branding are free. A one-time Pro purchase removes the branding and download QR code from exports permanently. No subscription.</p>
+        </details>
+      </div>
+    </section>
+    <section class="shell closing" aria-labelledby="closing-title">
+      <div>
+        <h2 id="closing-title" data-i18n="share.0">Share without saving to Photos.</h2>
+        <p data-i18n="share.1">Share with Quick Capture and the screenshot stays out of Photos.</p>
+        <a class="button primary" data-i18n-label="download" href="https://apps.apple.com/app/id6819757436"><i class="ic Apple" aria-hidden="true"></i><span data-i18n="download">Download on the App Store</span></a>
+      </div>
+      <a class="qr" href="https://apps.apple.com/app/id6819757436" data-i18n-label="download"><img src="assets/clipshare-app-store-qr.png" width="144" height="144" loading="lazy" alt="App Store"></a>
+    </section>
   </main>
   <footer class="shell footer">
-    <a class="brand" href="#main"><img src="icon.png" width="28" height="28" alt=""><span data-i18n="brand">ClipShare</span></a>
+    <a class="brand" href="#main"><img src="icon.png" width="34" height="34" alt=""><span data-i18n="brand">ClipShare</span></a>
     <div class="footer-links">
       <a href="support.html" data-legal="support" data-i18n="support">Support</a>
       <a href="privacy.html" data-legal="privacy" data-i18n="privacy">Privacy Policy</a>
+      <a href="terms.html" data-legal="terms" data-i18n="more.terms">Terms of Use</a>
     </div>
-    <a class="button" href="https://apps.apple.com/app/id6819757436" data-i18n="download">Download on the App Store</a>
   </footer>
 </body>
 </html>

@@ -1,94 +1,113 @@
-const video = document.querySelector("video");
-const consoleBar = document.querySelector(".console");
-const chapters = [...document.querySelectorAll("[data-start]")];
-const playButton = document.querySelector(".toggle-play");
-const soundButton = document.querySelector(".toggle-sound");
-const fullscreenButton = document.querySelector(".fullscreen");
-const progress = document.querySelector(".progress");
-let pendingChapter;
-
-const favoritePicker = document.querySelector(".favorite-picker");
-const favoriteButtons = [...favoritePicker.querySelectorAll("[data-favorite]")];
-const favoritePreviews = [...document.querySelectorAll("[data-preview]")];
-for (const button of favoriteButtons) {
-  button.addEventListener("click", () => {
-    for (const option of favoriteButtons) {
-      option.setAttribute("aria-pressed", String(option === button));
+(() => {
+  const one = selector => document.querySelector(selector);
+  const stage = one('.tryout');
+  const cut = one('.result');
+  const preview = cut.querySelector('img');
+  const choices = [...document.querySelectorAll('[data-favorite]')];
+  function showSelection(choice) {
+    for (const button of choices) button.setAttribute('aria-pressed', String(button === choice));
+    const changed = stage.dataset.active !== choice.dataset.favorite;
+    stage.dataset.active = choice.dataset.favorite;
+    preview.alt = choice.textContent.trim();
+    if (changed && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      cut.animate([{opacity:.45,scale:.88,translate:'8% 0'},{opacity:1,scale:1.025,offset:.73},{scale:1,translate:'0 0'}],
+        {duration:360,easing:'cubic-bezier(.21,.8,.4,1)'});
     }
-    for (const preview of favoritePreviews) {
-      preview.hidden = preview.dataset.preview !== button.dataset.favorite;
-    }
-  });
-}
-favoritePicker.hidden = false;
-
-function syncButtons() {
-  playButton.textContent = video.paused
-    ? (playButton.dataset.startLabel ?? "播放")
-    : (playButton.dataset.stopLabel ?? "暂停");
-  soundButton.textContent = video.muted
-    ? (soundButton.dataset.startLabel ?? "开启声音")
-    : (soundButton.dataset.stopLabel ?? "静音");
-}
-
-function syncChapters() {
-  const current = chapters.findLast((button) => Number(button.dataset.start) <= video.currentTime);
-  for (const button of chapters) {
-    button.setAttribute("aria-current", String(button === current));
   }
-  if (Number.isFinite(video.duration)) progress.style.setProperty("--progress", video.currentTime / video.duration);
-}
-
-function play() {
-  video.play().catch(syncButtons);
-}
-
-function goToChapter() {
-  if (pendingChapter === undefined || video.readyState < 1) return;
-  video.currentTime = pendingChapter;
-  pendingChapter = undefined;
-  syncChapters();
-}
-
-for (const button of chapters) {
-  button.addEventListener("click", () => {
-    pendingChapter = Number(button.dataset.start);
-    goToChapter();
-    play();
+  choices.forEach(button=>button.addEventListener('click',()=>showSelection(button)));
+  one('.favorite-picker').hidden = false;
+  const menu = one('.menu-button');
+  function menuOpen(next) {
+    menu.setAttribute('aria-expanded',String(next));
+    one('.bar').classList.toggle('expanded',next);
+  }
+  menu.addEventListener('click',event=>{
+    const opening=menu.getAttribute('aria-expanded')==='false';
+    menuOpen(opening);
+    if(opening && event.detail===0) one('#navigation a').focus();
   });
-}
-playButton.addEventListener("click", () => {
-  if (video.paused) play();
-  else video.pause();
-});
-soundButton.addEventListener("click", () => {
-  video.muted = !video.muted;
-  if (!video.muted && video.paused) play();
-});
-if (document.fullscreenEnabled || typeof video.webkitEnterFullscreen === "function") {
-  fullscreenButton.hidden = false;
-  fullscreenButton.addEventListener("click", () => {
-    if (document.fullscreenEnabled) video.requestFullscreen().catch(() => {});
-    else video.webkitEnterFullscreen();
+  document.addEventListener('click',e=>{ if (!menu.contains(e.target)) menuOpen(false); });
+  document.addEventListener('focusin',e=>{ if(!e.target.closest('.bar')) menuOpen(false); });
+  document.addEventListener('keydown',e=>{
+    if(e.key==='Escape' && menu.getAttribute('aria-expanded')==='true'){menuOpen(false);menu.focus();}
   });
-}
-video.addEventListener("click", () => playButton.click());
-video.addEventListener("play", syncButtons);
-video.addEventListener("pause", syncButtons);
-video.addEventListener("volumechange", syncButtons);
-video.addEventListener("loadedmetadata", goToChapter);
-video.addEventListener("timeupdate", syncChapters);
-video.addEventListener("emptied", () => {
-  progress.style.setProperty("--progress", 0);
-  syncButtons();
-  syncChapters();
-});
-document.addEventListener("clipshare-language", () => {
-  pendingChapter = undefined;
-  syncButtons();
-  syncChapters();
-});
 
-consoleBar.hidden = false;
-video.controls = false;
-syncButtons();
+  const video = one('video');
+  const chapters = [...document.querySelectorAll('[data-start]')];
+  const playButton = one('.toggle-play');
+  const sound = one('.toggle-sound');
+  const fullscreen = one('.fullscreen');
+  const progress = one('.progress');
+  const time = one('.time');
+  const label = (el,txt) => { el.title=txt; el.setAttribute('aria-label',txt); };
+  function syncButtons(){
+    playButton.classList.toggle('playing',!video.paused);
+    sound.classList.toggle('audible',!video.muted);
+    label(playButton,(video.paused?playButton.dataset.startLabel:playButton.dataset.stopLabel) || 'Play');
+    label(sound,(video.muted?sound.dataset.startLabel:sound.dataset.stopLabel) || 'Sound');
+  }
+  const stamp = v => '0:'+String(Math.floor(v)).padStart(2,'0');
+  function syncChapters(){
+    const pos=video.currentTime||0;
+    const current = chapters.filter(button=>Number(button.dataset.start)<=pos).pop();
+    for (const button of chapters) button.setAttribute('aria-current', String(button===current));
+    time.textContent = stamp(pos)+' / 0:16';
+    progress.value=pos;
+    progress.style.setProperty('--progress',pos*100/16+'%');
+    progress.setAttribute('aria-valuetext',time.textContent);
+  }
+  let pending;
+  function applySeek(){
+    if(pending===undefined||!video.readyState) return;
+    video.currentTime=pending;
+    pending=undefined;
+    syncChapters();
+  }
+  function play(){ video.play().catch(syncButtons); }
+  for (const button of chapters) button.addEventListener('click',()=>{
+    pending=Number(button.dataset.start);
+    applySeek();play();
+  });
+  one('.secondary').addEventListener('click',()=>{pending=0;applySeek();play();});
+  progress.addEventListener('input',()=>{
+    pending=Number(progress.value);
+    if(video.readyState) applySeek();
+    else if(video.preload==='none') {video.preload='auto';video.load();}
+  });
+  playButton.addEventListener('click',()=>video.paused?play():video.pause());
+  sound.addEventListener('click',()=>{
+    video.muted=!video.muted;
+    if(!video.muted&&video.paused) play();
+  });
+  if(document.fullscreenEnabled || typeof video.webkitEnterFullscreen==='function'){
+    fullscreen.hidden=false;
+    fullscreen.addEventListener('click',()=>{
+      if(document.fullscreenElement) document.exitFullscreen();
+      else if(document.fullscreenEnabled) one('.showcase').requestFullscreen().catch(()=>video.webkitEnterFullscreen?.());
+      else video.webkitEnterFullscreen();
+    });
+  }
+  if ('IntersectionObserver' in window) {
+    const visibility=new IntersectionObserver(entries=>{
+      if (!entries[entries.length-1].isIntersecting && !video.paused && !document.fullscreenElement) video.pause();
+    });
+    visibility.observe(one('#demo'));
+  }
+  document.addEventListener('visibilitychange',()=>{
+    if(document.hidden && !video.paused && !document.pictureInPictureElement) video.pause();
+  });
+  video.addEventListener('click',()=>playButton.click());
+  for(const event of ['pause','play','volumechange','emptied']) video.addEventListener(event,syncButtons);
+  for(const event of ['timeupdate','emptied']) video.addEventListener(event,syncChapters);
+  video.addEventListener('loadedmetadata',applySeek);
+  document.addEventListener('clipshare-language',()=>{
+    pending=undefined;
+    const picker=one('.language-select');
+    one('#selected-language').textContent=picker.selectedOptions[0].text;
+    showSelection(choices.find(button=>button.getAttribute('aria-pressed')==='true'));
+    syncButtons();syncChapters();
+  });
+  one('.console').hidden=false;
+  video.controls=false;
+  syncButtons();syncChapters();
+})();

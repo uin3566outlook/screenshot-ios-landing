@@ -37,7 +37,7 @@
     }
     const url = new URL(window.location.href);
     url.searchParams.set("lang", language);
-    window.history.replaceState(window.history.state, "", url);
+    if (location.protocol !== "file:") window.history.replaceState(window.history.state, "", url);
   }
 
   const catalog = clipShareLocales;
@@ -60,7 +60,7 @@
     root.lang = language;
     root.dir = language === "ar" ? "rtl" : "ltr";
     document.title = copy.title;
-    document.querySelector('meta[name="description"]').content = copy.hero[2];
+    document.querySelector('meta[name="description"]').content = copy.more.intro;
     picker.value = language;
     picker.setAttribute("aria-label", copy.language);
 
@@ -92,7 +92,7 @@
     document.dispatchEvent(new Event("clipshare-language"));
   }
 
-  render(normalize(queries.get("lang")) ?? normalize(readPreference()) ?? "en");
+  render(normalize(queries.get("lang")) ?? normalize(readPreference()) ?? normalize(navigator.language) ?? "en");
   picker.disabled = false;
   picker.addEventListener("change", () => {
     render(normalize(picker.value) ?? "en");
