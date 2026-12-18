@@ -1,6 +1,5 @@
 for (const [locale, more] of Object.entries({
   "zh-Hans": {
-    "text": "文字",
     "video": "视频演示",
     "faq": "常见问题",
     "free": "免费下载",
@@ -68,7 +67,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "看 16 秒演示"
   },
   "en": {
-    "text": "Text",
     "video": "Demo",
     "faq": "FAQ",
     "free": "Get for free",
@@ -136,7 +134,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "16-sec demo"
   },
   "zh-Hant": {
-    "text": "文字",
     "video": "影片示範",
     "faq": "常見問題",
     "free": "免費下載",
@@ -204,7 +201,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "看 16 秒示範"
   },
   "ja": {
-    "text": "テキスト",
     "video": "デモ",
     "faq": "よくある質問",
     "free": "無料で入手",
@@ -272,7 +268,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "16秒のデモ"
   },
   "ko": {
-    "text": "텍스트",
     "video": "데모",
     "faq": "자주 묻는 질문",
     "free": "무료 다운로드",
@@ -340,7 +335,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "16초 데모"
   },
   "id": {
-    "text": "Teks",
     "video": "Demo",
     "faq": "Tanya jawab",
     "free": "Unduh gratis",
@@ -408,7 +402,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "Demo 16 dtk"
   },
   "th": {
-    "text": "ข้อความ",
     "video": "วิดีโอสาธิต",
     "faq": "คำถามที่พบบ่อย",
     "free": "ดาวน์โหลดฟรี",
@@ -476,7 +469,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "ดูคลิป 16 วิ"
   },
   "ar": {
-    "text": "نص",
     "video": "عرض توضيحي",
     "faq": "الأسئلة الشائعة",
     "free": "تنزيل مجاني",
@@ -544,7 +536,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "عرض ١٦ ثانية"
   },
   "es": {
-    "text": "Texto",
     "video": "Vídeo",
     "faq": "Preguntas frecuentes",
     "free": "Descarga gratis",
@@ -612,7 +603,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "Demo de 16 s"
   },
   "fr": {
-    "text": "Texte",
     "video": "Démo",
     "faq": "Questions fréquentes",
     "free": "Obtenir gratuitement",
@@ -680,7 +670,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "Démo de 16 s"
   },
   "de": {
-    "text": "Text",
     "video": "Demo",
     "faq": "Häufige Fragen",
     "free": "Gratis laden",
@@ -748,7 +737,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "16 Sek. Demo"
   },
   "pt-BR": {
-    "text": "Texto",
     "video": "Demonstração",
     "faq": "Perguntas frequentes",
     "free": "Baixar grátis",
@@ -816,7 +804,6 @@ for (const [locale, more] of Object.entries({
     "shortWatch": "Demo de 16 s"
   },
   "it": {
-    "text": "Testo",
     "video": "Demo",
     "faq": "Domande frequenti",
     "free": "Scarica gratis",

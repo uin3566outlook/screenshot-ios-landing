@@ -7,7 +7,7 @@
   let language = "en";
 
   const mediaURL = (file) => `media/${language}/${file}`;
-  const demoVersion = "?v=demo-highlights-1";
+  const demoVersion = "?v=demo-scroll-11";
   function updateDemo({ preservePlayback = false } = {}) {
     const time = preservePlayback ? video.currentTime : 0;
     const wasPlaying = preservePlayback && !video.paused;

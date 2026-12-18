@@ -40,7 +40,7 @@ const clipShareLocales = {
       "Keep your edits.",
       "Open a new screenshot while editing and the previous image stays in local history with your changes, even if you haven’t shared it."
     ],
-    "demo": "Quick Capture in 16 seconds",
+    "demo": "ClipShare in 16 seconds",
     "player": [
       "Play",
       "Pause",
@@ -56,7 +56,9 @@ const clipShareLocales = {
       "Arrow",
       "Favorites",
       "Share",
-      "Widgets"
+      "Widgets",
+      "Text",
+      "Scroll"
     ],
     "film": [
       [
@@ -152,7 +154,7 @@ const clipShareLocales = {
       "也能换张图。",
       "编辑时打开新截图，上一张图和当时的修改会自动留在本机历史里，没分享也能找回。"
     ],
-    "demo": "16 秒看懂极速截图",
+    "demo": "16 秒看懂摘享",
     "player": [
       "播放",
       "暂停",
@@ -168,7 +170,9 @@ const clipShareLocales = {
       "箭头",
       "收藏",
       "分享",
-      "小组件"
+      "小组件",
+      "文字",
+      "长图"
     ],
     "film": [
       [
@@ -264,7 +268,7 @@ const clipShareLocales = {
       "也能換張圖。",
       "編輯時開啟新截圖，上一張圖片和當時的修改會自動留在本機歷史記錄中，還沒分享也能找回。"
     ],
-    "demo": "16 秒看懂快速截圖",
+    "demo": "16 秒看懂摘享",
     "player": [
       "播放",
       "暫停",
@@ -280,7 +284,9 @@ const clipShareLocales = {
       "箭頭",
       "收藏",
       "分享",
-      "小工具"
+      "小工具",
+      "文字",
+      "長圖"
     ],
     "film": [
       [
@@ -376,7 +382,7 @@ const clipShareLocales = {
       "編集内容はそのまま。",
       "編集中に新しいスクショを開くと、共有前でも前の画像と編集内容が端末の履歴に残ります。"
     ],
-    "demo": "16秒でわかるクイック撮影",
+    "demo": "16秒でわかるClipShare",
     "player": [
       "再生",
       "一時停止",
@@ -392,7 +398,9 @@ const clipShareLocales = {
       "矢印",
       "お気に入り",
       "共有",
-      "ウィジェット"
+      "ウィジェット",
+      "テキスト",
+      "スクロール"
     ],
     "film": [
       [
@@ -488,7 +496,7 @@ const clipShareLocales = {
       "편집 내용은 그대로.",
       "편집 중에 새 스크린샷을 열면 공유 전이라도 이전 이미지와 편집 내용이 기기 기록에 남습니다."
     ],
-    "demo": "16초로 보는 빠른 캡처",
+    "demo": "16초로 보는 ClipShare",
     "player": [
       "재생",
       "일시 정지",
@@ -504,7 +512,9 @@ const clipShareLocales = {
       "화살표",
       "즐겨찾기",
       "공유",
-      "위젯"
+      "위젯",
+      "텍스트",
+      "스크롤"
     ],
     "film": [
       [
@@ -600,7 +610,7 @@ const clipShareLocales = {
       "Suntingan tetap ada.",
       "Jika Anda membuka tangkapan layar baru saat menyunting, gambar sebelumnya dan perubahannya tetap ada di riwayat lokal meski belum dibagikan."
     ],
-    "demo": "Tangkap Cepat dalam 16 detik",
+    "demo": "Kenali ClipShare dalam 16 detik",
     "player": [
       "Putar",
       "Jeda",
@@ -616,7 +626,9 @@ const clipShareLocales = {
       "Panah",
       "Favorit",
       "Bagikan",
-      "Widget"
+      "Widget",
+      "Teks",
+      "Gulir"
     ],
     "film": [
       [
@@ -712,7 +724,7 @@ const clipShareLocales = {
       "ยังเก็บสิ่งที่แก้ไว้",
       "เมื่อเปิดภาพหน้าจอใหม่ระหว่างแก้ไข ภาพก่อนหน้าและสิ่งที่แก้ไขจะอยู่ในประวัติบนเครื่องแม้ยังไม่ได้แชร์"
     ],
-    "demo": "ดูวิธีจับภาพด่วนใน 16 วินาที",
+    "demo": "รู้จัก ClipShare ใน 16 วินาที",
     "player": [
       "เล่น",
       "หยุดชั่วคราว",
@@ -728,7 +740,9 @@ const clipShareLocales = {
       "ลูกศร",
       "รายการโปรด",
       "แชร์",
-      "วิดเจ็ต"
+      "วิดเจ็ต",
+      "ข้อความ",
+      "เลื่อน"
     ],
     "film": [
       [
@@ -824,7 +838,7 @@ const clipShareLocales = {
       "واحتفظ بتعديلاتك",
       "إذا فتحت لقطة جديدة أثناء التعديل، تبقى الصورة السابقة مع تعديلاتك في السجل المحلي حتى إن لم تشاركها بعد."
     ],
-    "demo": "الالتقاط السريع في ١٦ ثانية",
+    "demo": "تعرّف على ClipShare في ١٦ ثانية",
     "player": [
       "تشغيل",
       "إيقاف مؤقت",
@@ -840,7 +854,9 @@ const clipShareLocales = {
       "سهم",
       "المفضلة",
       "مشاركة",
-      "الأدوات"
+      "الأدوات",
+      "نص",
+      "تمرير"
     ],
     "film": [
       [
@@ -936,7 +952,7 @@ const clipShareLocales = {
       "Conserva los cambios.",
       "Si abres otra captura mientras editas, la imagen anterior se queda en el historial local con tus cambios, aunque aún no la hayas compartido."
     ],
-    "demo": "Captura rápida en 16 segundos",
+    "demo": "ClipShare en 16 segundos",
     "player": [
       "Reproducir",
       "Pausar",
@@ -952,7 +968,9 @@ const clipShareLocales = {
       "Flecha",
       "Favoritos",
       "Compartir",
-      "Widgets"
+      "Widgets",
+      "Texto",
+      "Desplazar"
     ],
     "film": [
       [
@@ -1048,7 +1066,7 @@ const clipShareLocales = {
       "Gardez vos retouches.",
       "Si vous ouvrez une nouvelle capture en cours de retouche, la précédente reste dans l’historique local avec vos modifications, même avant le partage."
     ],
-    "demo": "Capture rapide en 16 secondes",
+    "demo": "ClipShare en 16 secondes",
     "player": [
       "Lire",
       "Pause",
@@ -1064,7 +1082,9 @@ const clipShareLocales = {
       "Flèche",
       "Favoris",
       "Partager",
-      "Widgets"
+      "Widgets",
+      "Texte",
+      "Défilement"
     ],
     "film": [
       [
@@ -1160,7 +1180,7 @@ const clipShareLocales = {
       "Änderungen behalten.",
       "Öffnest du beim Bearbeiten einen neuen Screenshot, bleibt das vorherige Bild samt Änderungen im lokalen Verlauf, auch wenn du es noch nicht geteilt hast."
     ],
-    "demo": "Schnellaufnahme in 16 Sekunden",
+    "demo": "ClipShare in 16 Sekunden",
     "player": [
       "Abspielen",
       "Pausieren",
@@ -1176,7 +1196,9 @@ const clipShareLocales = {
       "Pfeil",
       "Favoriten",
       "Teilen",
-      "Widgets"
+      "Widgets",
+      "Text",
+      "Scrollen"
     ],
     "film": [
       [
@@ -1272,7 +1294,7 @@ const clipShareLocales = {
       "Mantenha as edições.",
       "Se você abrir outro print enquanto edita, a imagem anterior fica no histórico local com as alterações, mesmo antes de compartilhar."
     ],
-    "demo": "Captura Rápida em 16 segundos",
+    "demo": "ClipShare em 16 segundos",
     "player": [
       "Reproduzir",
       "Pausar",
@@ -1288,7 +1310,9 @@ const clipShareLocales = {
       "Seta",
       "Favoritos",
       "Compartilhar",
-      "Widgets"
+      "Widgets",
+      "Texto",
+      "Rolagem"
     ],
     "film": [
       [
@@ -1384,7 +1408,7 @@ const clipShareLocales = {
       "Mantieni le modifiche.",
       "Se apri un nuovo screenshot durante la modifica, la cronologia locale conserva l’immagine precedente con le modifiche, anche prima della condivisione."
     ],
-    "demo": "Acquisizione rapida in 16 secondi",
+    "demo": "ClipShare in 16 secondi",
     "player": [
       "Riproduci",
       "Pausa",
@@ -1400,7 +1424,9 @@ const clipShareLocales = {
       "Freccia",
       "Preferiti",
       "Condividi",
-      "Widget"
+      "Widget",
+      "Testo",
+      "Scorri"
     ],
     "film": [
       [
