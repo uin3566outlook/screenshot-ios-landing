@@ -2,8 +2,8 @@ const clipShareLocales = {
   "en": {
     "language": "Choose language",
     "hero": [
-      "One long chat.",
-      "One screenshot."
+      "Capture.",
+      "Share the point."
     ],
     "favorite": [
       "Favorites",
@@ -92,7 +92,7 @@ const clipShareLocales = {
     "download": "Download on the App Store",
     "support": "Support",
     "privacy": "Privacy Policy",
-    "title": "ClipShare · Scrolling screenshots and quick crops for iPhone",
+    "title": "ClipShare · Share the point.",
     "heroAlt": "Crop editor and a close-up of three saved favorites",
     "favoriteAlt": [
       "Favorites rail with top crop selected",
@@ -107,13 +107,15 @@ const clipShareLocales = {
       "Small widget with the latest export",
       "Medium widget with the latest three exports and a link to local history"
     ],
-    "historyAlt": "Local history with two columns of saved or shared images"
+    "historyAlt": "Local history with two columns of saved or shared images",
+    "watch": "Watch the 16-sec demo",
+    "close": "Close"
   },
   "zh-Hans": {
     "language": "切换语言",
     "hero": [
-      "整段聊天，",
-      "一张长图。"
+      "截图，",
+      "只发重点。"
     ],
     "favorite": [
       "收藏",
@@ -202,7 +204,7 @@ const clipShareLocales = {
     "download": "在 App Store 下载",
     "support": "支持",
     "privacy": "隐私政策",
-    "title": "摘享 · iPhone 滚动截图、长图拼接与快速裁剪",
+    "title": "摘享 · 只发重点。",
     "heroAlt": "双指裁剪 · 收藏",
     "favoriteAlt": [
       "收藏 · 顶部",
@@ -217,13 +219,15 @@ const clipShareLocales = {
       "小组件",
       "小组件 · 小号显示最近 1 张，中号显示 3 张。点一下，接着编辑。"
     ],
-    "historyAlt": "历史记录 · 分享或保存后的成品留在本机历史，可重新编辑或分享。"
+    "historyAlt": "历史记录 · 分享或保存后的成品留在本机历史，可重新编辑或分享。",
+    "watch": "看 16 秒演示",
+    "close": "关闭"
   },
   "zh-Hant": {
     "language": "切換語言",
     "hero": [
-      "整段對話，",
-      "一張長圖。"
+      "截圖，",
+      "只發重點。"
     ],
     "favorite": [
       "收藏",
@@ -312,7 +316,7 @@ const clipShareLocales = {
     "download": "從 App Store 下載",
     "support": "支援",
     "privacy": "隱私政策",
-    "title": "摘享 · iPhone 捲動截圖、長圖拼接與快速裁切",
+    "title": "摘享 · 只發重點。",
     "heroAlt": "雙指裁切 · 收藏",
     "favoriteAlt": [
       "收藏 · 頂部",
@@ -327,13 +331,15 @@ const clipShareLocales = {
       "小工具",
       "小工具 · 小型顯示最近 1 張，中型顯示 3 張。點開就能繼續編輯。"
     ],
-    "historyAlt": "歷史記錄 · 分享或儲存的成品留在本機，可再次編輯或分享。"
+    "historyAlt": "歷史記錄 · 分享或儲存的成品留在本機，可再次編輯或分享。",
+    "watch": "看 16 秒示範",
+    "close": "關閉"
   },
   "ja": {
     "language": "言語を選択",
     "hero": [
-      "長い会話も、",
-      "スクショ1枚に。"
+      "スクショして、",
+      "要点だけシェア。"
     ],
     "favorite": [
       "お気に入り",
@@ -422,7 +428,7 @@ const clipShareLocales = {
     "download": "App Store からダウンロード",
     "support": "サポート",
     "privacy": "プライバシーポリシー",
-    "title": "ClipShare · iPhoneでスクロール撮影とスクショの切り取り",
+    "title": "ClipShare · 要点だけシェア。",
     "heroAlt": "2本指で切り抜き · お気に入り",
     "favoriteAlt": [
       "お気に入り · 上部",
@@ -437,13 +443,15 @@ const clipShareLocales = {
       "ウィジェット",
       "ウィジェット · 最新の1枚または3枚を表示。タップすれば編集を再開できます。"
     ],
-    "historyAlt": "履歴 · 保存・共有した画像を端末の履歴から開き、再編集や再共有ができます。"
+    "historyAlt": "履歴 · 保存・共有した画像を端末の履歴から開き、再編集や再共有ができます。",
+    "watch": "16秒のデモを見る",
+    "close": "閉じる"
   },
   "ko": {
     "language": "언어 선택",
     "hero": [
-      "긴 대화도",
-      "한 장에 담아요"
+      "캡처하고,",
+      "핵심만 공유하세요."
     ],
     "favorite": [
       "즐겨찾기",
@@ -532,7 +540,7 @@ const clipShareLocales = {
     "download": "App Store에서 다운로드",
     "support": "지원",
     "privacy": "개인정보 처리방침",
-    "title": "ClipShare · iPhone 스크롤 캡처와 빠른 자르기",
+    "title": "ClipShare · 핵심만 공유하세요.",
     "heroAlt": "두 손가락 자르기 · 즐겨찾기",
     "favoriteAlt": [
       "즐겨찾기 · 상단",
@@ -547,13 +555,15 @@ const clipShareLocales = {
       "위젯",
       "위젯 · 최근 한 장 또는 세 장을 보고, 탭하면 편집을 이어갈 수 있어요."
     ],
-    "historyAlt": "기록 · 저장하거나 공유한 이미지를 기기 내 기록에서 다시 편집하거나 공유하세요."
+    "historyAlt": "기록 · 저장하거나 공유한 이미지를 기기 내 기록에서 다시 편집하거나 공유하세요.",
+    "watch": "16초 영상 보기",
+    "close": "닫기"
   },
   "id": {
     "language": "Pilih bahasa",
     "hero": [
-      "Seluruh obrolan.",
-      "Satu gambar."
+      "Ambil cuplikan.",
+      "Bagikan intinya."
     ],
     "favorite": [
       "Favorit",
@@ -642,7 +652,7 @@ const clipShareLocales = {
     "download": "Unduh di App Store",
     "support": "Dukungan",
     "privacy": "Kebijakan Privasi",
-    "title": "ClipShare · Tangkapan layar panjang di iPhone",
+    "title": "ClipShare · Bagikan intinya.",
     "heroAlt": "Potong dengan dua jari · Favorit",
     "favoriteAlt": [
       "Favorit · Atas",
@@ -657,13 +667,15 @@ const clipShareLocales = {
       "Widget",
       "Widget · Lihat satu atau tiga hasil terbaru. Ketuk untuk lanjut mengedit."
     ],
-    "historyAlt": "Riwayat · Buka kembali hasil yang disimpan atau dibagikan dari riwayat di perangkat."
+    "historyAlt": "Riwayat · Buka kembali hasil yang disimpan atau dibagikan dari riwayat di perangkat.",
+    "watch": "Lihat demo 16 detik",
+    "close": "Tutup"
   },
   "th": {
     "language": "เลือกภาษา",
     "hero": [
-      "แชตยาว ๆ",
-      "ในภาพเดียว"
+      "จับภาพหน้าจอ",
+      "แชร์เฉพาะส่วนสำคัญ"
     ],
     "favorite": [
       "รายการโปรด",
@@ -752,7 +764,7 @@ const clipShareLocales = {
     "download": "ดาวน์โหลดบน App Store",
     "support": "การสนับสนุน",
     "privacy": "นโยบายความเป็นส่วนตัว",
-    "title": "ClipShare · จับภาพหน้าจอแบบยาวบน iPhone",
+    "title": "ClipShare · แชร์เฉพาะส่วนสำคัญ",
     "heroAlt": "ครอบตัดด้วยสองนิ้ว · รายการโปรด",
     "favoriteAlt": [
       "รายการโปรด · ส่วนบน",
@@ -767,13 +779,15 @@ const clipShareLocales = {
       "วิดเจ็ต",
       "วิดเจ็ต · ดูภาพล่าสุด 1 หรือ 3 ภาพ แตะเพื่อแก้ไขต่อได้เลย"
     ],
-    "historyAlt": "ประวัติ · เปิดภาพที่เคยบันทึกหรือแชร์ เพื่อแก้ไขหรือแชร์อีกครั้ง"
+    "historyAlt": "ประวัติ · เปิดภาพที่เคยบันทึกหรือแชร์ เพื่อแก้ไขหรือแชร์อีกครั้ง",
+    "watch": "ดูเดโม 16 วินาที",
+    "close": "ปิด"
   },
   "ar": {
     "language": "اختيار اللغة",
     "hero": [
-      "محادثة كاملة",
-      "في لقطة واحدة"
+      "التقط الشاشة.",
+      "شارك ما يهمّ."
     ],
     "favorite": [
       "المفضلة",
@@ -862,7 +876,7 @@ const clipShareLocales = {
     "download": "تنزيل من App Store",
     "support": "الدعم",
     "privacy": "سياسة الخصوصية",
-    "title": "ClipShare · لقطات شاشة طويلة على iPhone",
+    "title": "ClipShare · شارك ما يهمّ.",
     "heroAlt": "القصّ بإصبعين · المفضلة",
     "favoriteAlt": [
       "المفضلة · الأعلى",
@@ -877,13 +891,15 @@ const clipShareLocales = {
       "الأدوات المصغّرة",
       "الأدوات المصغّرة · اعرض أحدث صورة أو آخر ثلاث صور. اضغط على أي صورة لمتابعة تحريرها."
     ],
-    "historyAlt": "السجل · افتح الصور المحفوظة أو المشارَكة من السجل على جهازك لتحريرها أو مشاركتها مجددًا."
+    "historyAlt": "السجل · افتح الصور المحفوظة أو المشارَكة من السجل على جهازك لتحريرها أو مشاركتها مجددًا.",
+    "watch": "شاهد العرض في ١٦ ثانية",
+    "close": "إغلاق"
   },
   "es": {
     "language": "Elegir idioma",
     "hero": [
-      "Todo el chat.",
-      "Una sola captura."
+      "Haz una captura.",
+      "Comparte lo esencial."
     ],
     "favorite": [
       "Favoritos",
@@ -972,7 +988,7 @@ const clipShareLocales = {
     "download": "Descargar en App Store",
     "support": "Soporte",
     "privacy": "Política de privacidad",
-    "title": "ClipShare · Capturas con desplazamiento en el iPhone",
+    "title": "ClipShare · Comparte lo esencial.",
     "heroAlt": "Recorte con dos dedos · Favoritos",
     "favoriteAlt": [
       "Favoritos · Arriba",
@@ -987,13 +1003,15 @@ const clipShareLocales = {
       "Widgets",
       "Widgets · Muestra la última exportación o las tres últimas. Toca una para seguir editando."
     ],
-    "historyAlt": "Historial · Vuelve a editar o compartir desde el historial local las imágenes que guardaste o compartiste."
+    "historyAlt": "Historial · Vuelve a editar o compartir desde el historial local las imágenes que guardaste o compartiste.",
+    "watch": "Ver demo de 16 s",
+    "close": "Cerrar"
   },
   "fr": {
     "language": "Choisir la langue",
     "hero": [
-      "Toute la discussion.",
-      "Une seule capture."
+      "Faites une capture.",
+      "Partagez l’essentiel."
     ],
     "favorite": [
       "Favoris",
@@ -1082,7 +1100,7 @@ const clipShareLocales = {
     "download": "Télécharger sur l’App Store",
     "support": "Assistance",
     "privacy": "Politique de confidentialité",
-    "title": "ClipShare · Captures défilantes et recadrage sur iPhone",
+    "title": "ClipShare · Partagez l’essentiel.",
     "heroAlt": "Recadrage à deux doigts · Favoris",
     "favoriteAlt": [
       "Favoris · Haut",
@@ -1097,13 +1115,15 @@ const clipShareLocales = {
       "Widgets",
       "Widgets · Retrouvez la dernière image ou les trois dernières. Touchez pour reprendre l’édition."
     ],
-    "historyAlt": "Historique · Rouvrez un export enregistré ou partagé depuis l’historique sur cet appareil."
+    "historyAlt": "Historique · Rouvrez un export enregistré ou partagé depuis l’historique sur cet appareil.",
+    "watch": "Voir la démo de 16 s",
+    "close": "Fermer"
   },
   "de": {
     "language": "Sprache wählen",
     "hero": [
-      "Ein ganzer Chat.",
-      "Ein Screenshot."
+      "Screenshot machen.",
+      "Das Wichtige teilen."
     ],
     "favorite": [
       "Favoriten",
@@ -1192,7 +1212,7 @@ const clipShareLocales = {
     "download": "Im App Store laden",
     "support": "Support",
     "privacy": "Datenschutzerklärung",
-    "title": "ClipShare · Scroll-Screenshots auf dem iPhone",
+    "title": "ClipShare · Das Wichtige teilen.",
     "heroAlt": "Zuschnitt mit zwei Fingern · Favoriten",
     "favoriteAlt": [
       "Favoriten · Oben",
@@ -1207,13 +1227,15 @@ const clipShareLocales = {
       "Widgets",
       "Widgets · Zeigt den letzten Export oder die letzten drei. Antippen und weiterbearbeiten."
     ],
-    "historyAlt": "Verlauf · Gespeicherte oder geteilte Bilder im lokalen Verlauf öffnen, bearbeiten oder erneut teilen."
+    "historyAlt": "Verlauf · Gespeicherte oder geteilte Bilder im lokalen Verlauf öffnen, bearbeiten oder erneut teilen.",
+    "watch": "16-Sekunden-Demo ansehen",
+    "close": "Schließen"
   },
   "pt-BR": {
     "language": "Escolher idioma",
     "hero": [
-      "A conversa toda.",
-      "Um único print."
+      "Capture a tela.",
+      "Envie só o essencial."
     ],
     "favorite": [
       "Favoritos",
@@ -1302,7 +1324,7 @@ const clipShareLocales = {
     "download": "Baixar na App Store",
     "support": "Suporte",
     "privacy": "Política de Privacidade",
-    "title": "ClipShare · Captura de tela longa no iPhone",
+    "title": "ClipShare · Envie só o essencial.",
     "heroAlt": "Recorte com dois dedos · Favoritos",
     "favoriteAlt": [
       "Favoritos · Topo",
@@ -1317,13 +1339,15 @@ const clipShareLocales = {
       "Widgets",
       "Widgets · Veja a exportação mais recente ou as últimas três. Toque para continuar editando."
     ],
-    "historyAlt": "Histórico · Reabra imagens salvas ou compartilhadas no histórico local para editar ou compartilhar novamente."
+    "historyAlt": "Histórico · Reabra imagens salvas ou compartilhadas no histórico local para editar ou compartilhar novamente.",
+    "watch": "Ver demonstração de 16 s",
+    "close": "Fechar"
   },
   "it": {
     "language": "Scegli lingua",
     "hero": [
-      "Tutta la chat.",
-      "Un solo screenshot."
+      "Cattura lo schermo.",
+      "Condividi l’essenziale."
     ],
     "favorite": [
       "Preferiti",
@@ -1412,7 +1436,7 @@ const clipShareLocales = {
     "download": "Scarica su App Store",
     "support": "Assistenza",
     "privacy": "Informativa sulla privacy",
-    "title": "ClipShare · Screenshot a scorrimento su iPhone",
+    "title": "ClipShare · Condividi l’essenziale.",
     "heroAlt": "Ritaglio a due dita · Preferiti",
     "favoriteAlt": [
       "Preferiti · In alto",
@@ -1427,6 +1451,8 @@ const clipShareLocales = {
       "Widget",
       "Widget · Mostra l’ultima esportazione o le ultime tre. Tocca per continuare a modificare."
     ],
-    "historyAlt": "Cronologia · Riapri dalla cronologia locale le immagini salvate o condivise per modificarle o condividerle di nuovo."
+    "historyAlt": "Cronologia · Riapri dalla cronologia locale le immagini salvate o condivise per modificarle o condividerle di nuovo.",
+    "watch": "Guarda la demo di 16 s",
+    "close": "Chiudi"
   }
 };

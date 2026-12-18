@@ -7,11 +7,11 @@ for (const [locale, more] of Object.entries({
     "account": "无需注册",
     "terms": "使用条款",
     "picks": [
-      "出发时间",
-      "早餐",
-      "碰面地点"
+      "取餐信息",
+      "餐品明细",
+      "付款金额"
     ],
-    "intro": "边录屏边滚动，把聊天或网页拼成长图。裁剪、打码后直接分享，不用先存相册。",
+    "intro": "用「极速截图」截屏，马上就能编辑。裁剪、打码后直接分享，不用先存相册。",
     "seek": "点选下方功能，直接看对应片段。",
     "pinch": "双指捏合调整范围，拖动图片对准要分享的部分。",
     "mark": "打码与标注",
@@ -51,14 +51,21 @@ for (const [locale, more] of Object.entries({
       "how": "如何截长图",
       "label": "滚动截图",
       "steps": [
-        "打开摘享的「滚动截图」，点「开始录制」，按系统提示确认。",
+        "在「滚动截图」点「开始录制」，按系统提示确认。",
         "切到目标 App，朝同一方向慢慢滚动。",
         "停止录屏，回到摘享预览长图。双击放大查看细节，裁剪、标注后就能分享。"
       ],
       "imports": "也可以导入已有录屏，或按从上到下的顺序选取 2–8 张有重叠的截图。",
       "preview": "长图预览",
-      "record": "滚动截图"
-    }
+      "record": "滚动截图",
+      "picks": [
+        "出发时间",
+        "早餐",
+        "碰面地点"
+      ],
+      "view": "查看录制界面"
+    },
+    "shortWatch": "看 16 秒演示"
   },
   "en": {
     "text": "Text",
@@ -68,11 +75,11 @@ for (const [locale, more] of Object.entries({
     "account": "No sign-up",
     "terms": "Terms of Use",
     "picks": [
-      "Train time",
-      "Breakfast",
-      "Meetup"
+      "Pickup info",
+      "Items",
+      "Payment"
     ],
-    "intro": "Record as you scroll through a chat or webpage to make one long screenshot. Crop, blur names and share without saving to Photos first.",
+    "intro": "Open screenshots directly in the editor with Quick Capture. Crop, blur and mark them up, then share without saving to Photos first.",
     "seek": "Pick a feature to jump to that moment.",
     "pinch": "Pinch to adjust the frame and drag the image to line up your shot.",
     "mark": "Markup",
@@ -118,8 +125,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "You can also import a screen recording or select 2–8 overlapping screenshots in order from top to bottom.",
       "preview": "Long screenshot preview",
-      "record": "Scrolling Screenshot"
-    }
+      "record": "Scrolling Screenshot",
+      "picks": [
+        "Train time",
+        "Breakfast",
+        "Meetup"
+      ],
+      "view": "View recording screen"
+    },
+    "shortWatch": "16-sec demo"
   },
   "zh-Hant": {
     "text": "文字",
@@ -129,11 +143,11 @@ for (const [locale, more] of Object.entries({
     "account": "無需註冊",
     "terms": "使用條款",
     "picks": [
-      "出發時間",
-      "早餐",
-      "碰面地點"
+      "取餐資訊",
+      "餐點明細",
+      "付款金額"
     ],
-    "intro": "錄製螢幕時慢慢捲動，摘享就能把對話或網頁拼成一張長圖。裁掉多餘的部分，遮住姓名和大頭照，直接分享，不用先存進相簿。",
+    "intro": "用「快速截圖」擷取畫面，馬上就能編輯。裁切、遮住個資後直接分享，免存相簿。",
     "seek": "點選下方功能，直接看對應片段。",
     "pinch": "雙指縮放調整範圍，拖曳圖片對準要分享的部分。",
     "mark": "馬賽克與標註",
@@ -179,8 +193,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "也可以匯入現有的螢幕錄影，或由上到下依序選取 2–8 張內容部分重疊的截圖。",
       "preview": "長圖預覽",
-      "record": "捲動截圖"
-    }
+      "record": "捲動截圖",
+      "picks": [
+        "出發時間",
+        "早餐",
+        "碰面地點"
+      ],
+      "view": "查看錄製畫面"
+    },
+    "shortWatch": "看 16 秒示範"
   },
   "ja": {
     "text": "テキスト",
@@ -190,11 +211,11 @@ for (const [locale, more] of Object.entries({
     "account": "登録不要",
     "terms": "利用規約",
     "picks": [
-      "電車の時間",
-      "朝ごはん",
-      "待ち合わせ"
+      "受け取り情報",
+      "注文明細",
+      "支払額"
     ],
-    "intro": "画面を収録しながらチャットやウェブページをゆっくりスクロール。縦長のスクショを切り取り、名前をぼかして、写真に保存せずに共有できます。",
+    "intro": "iPhoneのスクショを切り取り、モザイクや矢印を追加。クイック撮影なら「写真」に保存せずに共有できます。",
     "seek": "機能を選ぶと、その場面から再生します。",
     "pinch": "2本指で範囲を調整し、画像をドラッグして位置を合わせます。",
     "mark": "モザイクと注釈",
@@ -240,8 +261,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "収録済みの動画を読み込むか、内容が一部重なるスクショを上から順に2〜8枚選んでつなげることもできます。",
       "preview": "長いスクリーンショットのプレビュー",
-      "record": "スクロールスクリーンショット"
-    }
+      "record": "スクロールスクリーンショット",
+      "picks": [
+        "電車の時間",
+        "朝ごはん",
+        "待ち合わせ"
+      ],
+      "view": "収録画面を見る"
+    },
+    "shortWatch": "16秒のデモ"
   },
   "ko": {
     "text": "텍스트",
@@ -251,11 +279,11 @@ for (const [locale, more] of Object.entries({
     "account": "가입 불필요",
     "terms": "이용 약관",
     "picks": [
-      "기차 시간",
-      "아침 메뉴",
-      "만날 장소"
+      "픽업 정보",
+      "주문 내역",
+      "결제 금액"
     ],
-    "intro": "채팅이나 웹페이지를 천천히 스크롤하며 화면을 녹화하세요. 긴 스크린샷에서 필요한 부분을 자르고 이름을 가린 뒤 사진 앱에 저장하지 않고 바로 공유하세요.",
+    "intro": "iPhone 스크린샷을 자르고, 개인 정보를 가리고, 중요한 부분을 표시하세요. 빠른 캡처로 사진 앱에 저장하지 않고 공유할 수 있어요.",
     "seek": "기능을 선택하면 해당 장면부터 재생돼요.",
     "pinch": "두 손가락으로 범위를 조절하고 이미지를 드래그해 위치를 맞추세요.",
     "mark": "모자이크와 주석",
@@ -301,8 +329,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "기존 화면 녹화 영상을 불러오거나 일부가 겹치는 스크린샷 2~8장을 위에서 아래 순서로 선택해 이어 붙일 수도 있습니다.",
       "preview": "긴 스크린샷 미리보기",
-      "record": "스크롤 스크린샷"
-    }
+      "record": "스크롤 스크린샷",
+      "picks": [
+        "기차 시간",
+        "아침 메뉴",
+        "만날 장소"
+      ],
+      "view": "녹화 화면 보기"
+    },
+    "shortWatch": "16초 데모"
   },
   "id": {
     "text": "Teks",
@@ -312,11 +347,11 @@ for (const [locale, more] of Object.entries({
     "account": "Tanpa akun",
     "terms": "Ketentuan Penggunaan",
     "picks": [
-      "Jam kereta",
-      "Sarapan",
-      "Titik temu"
+      "Info pengambilan",
+      "Pesanan",
+      "Pembayaran"
     ],
-    "intro": "Rekam layar sambil menggulir obrolan atau halaman web. Potong tangkapan layar panjang, samarkan nama, lalu bagikan tanpa menyimpannya ke Foto terlebih dahulu.",
+    "intro": "Pangkas, samarkan, dan tandai tangkapan layar di iPhone. Bagikan lewat Tangkap Cepat tanpa menyimpan ke Foto.",
     "seek": "Pilih fitur untuk langsung melihat bagiannya.",
     "pinch": "Cubit untuk mengatur area, lalu seret gambar ke posisi yang diinginkan.",
     "mark": "Penanda",
@@ -362,8 +397,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "Anda juga bisa mengimpor rekaman layar atau memilih 2–8 tangkapan layar yang saling tumpang tindih secara berurutan dari atas ke bawah.",
       "preview": "Pratinjau tangkapan panjang",
-      "record": "Tangkapan Layar Gulir"
-    }
+      "record": "Tangkapan Layar Gulir",
+      "picks": [
+        "Jam kereta",
+        "Sarapan",
+        "Titik temu"
+      ],
+      "view": "Lihat layar perekaman"
+    },
+    "shortWatch": "Demo 16 dtk"
   },
   "th": {
     "text": "ข้อความ",
@@ -373,11 +415,11 @@ for (const [locale, more] of Object.entries({
     "account": "ไม่ต้องสมัคร",
     "terms": "ข้อกำหนดการใช้งาน",
     "picks": [
-      "เวลารถไฟ",
-      "มื้อเช้า",
-      "จุดนัดพบ"
+      "ข้อมูลรับออเดอร์",
+      "รายการอาหาร",
+      "ยอดชำระ"
     ],
-    "intro": "บันทึกหน้าจอขณะเลื่อนดูแชตหรือหน้าเว็บ ครอบตัดภาพยาว เบลอชื่อ แล้วแชร์ได้เลยโดยไม่ต้องบันทึกลงในแอปรูปภาพก่อน",
+    "intro": "ครอบตัด ปิดบังข้อมูล และขีดเขียนบนภาพหน้าจอ iPhone แชร์ผ่านการจับภาพด่วนโดยไม่ต้องบันทึกลงรูปภาพ",
     "seek": "เลือกฟีเจอร์เพื่อดูช่วงนั้นทันที",
     "pinch": "ใช้สองนิ้วปรับกรอบ แล้วลากรูปไปยังตำแหน่งที่ต้องการ",
     "mark": "เครื่องมือทำเครื่องหมาย",
@@ -423,8 +465,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "คุณยังนำเข้าวิดีโอบันทึกหน้าจอหรือเลือกภาพหน้าจอที่มีเนื้อหาซ้อนกัน 2–8 ภาพตามลำดับจากบนลงล่างได้",
       "preview": "ตัวอย่างภาพหน้าจอแบบยาว",
-      "record": "ภาพหน้าจอแบบเลื่อน"
-    }
+      "record": "ภาพหน้าจอแบบเลื่อน",
+      "picks": [
+        "เวลารถไฟ",
+        "มื้อเช้า",
+        "จุดนัดพบ"
+      ],
+      "view": "ดูหน้าจอบันทึก"
+    },
+    "shortWatch": "ดูคลิป 16 วิ"
   },
   "ar": {
     "text": "نص",
@@ -434,11 +483,11 @@ for (const [locale, more] of Object.entries({
     "account": "بلا تسجيل",
     "terms": "شروط الاستخدام",
     "picks": [
-      "موعد القطار",
-      "الفطور",
-      "مكان اللقاء"
+      "تفاصيل الاستلام",
+      "الأصناف",
+      "المبلغ المدفوع"
     ],
-    "intro": "سجّل الشاشة وأنت تمرّر ببطء في محادثة أو صفحة ويب. اقتصّ اللقطة الطويلة، وموّه الأسماء، ثم شاركها من دون حفظها أولًا في تطبيق الصور.",
+    "intro": "قصّ لقطات الشاشة على iPhone وموّه التفاصيل وأضف ملاحظاتك. شاركها بالالتقاط السريع دون حفظها في الصور.",
     "seek": "اختر ميزة لمشاهدة المقطع الخاص بها.",
     "pinch": "اضبط الإطار بإصبعين واسحب الصورة إلى المكان المناسب.",
     "mark": "التمويه والتعليقات",
@@ -484,8 +533,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "يمكنك أيضًا استيراد تسجيل شاشة أو اختيار ما بين ٢ و٨ لقطات شاشة متداخلة بالترتيب من الأعلى إلى الأسفل.",
       "preview": "معاينة اللقطة الطويلة",
-      "record": "لقطة شاشة بالتمرير"
-    }
+      "record": "لقطة شاشة بالتمرير",
+      "picks": [
+        "موعد القطار",
+        "الفطور",
+        "مكان اللقاء"
+      ],
+      "view": "عرض شاشة التسجيل"
+    },
+    "shortWatch": "عرض ١٦ ثانية"
   },
   "es": {
     "text": "Texto",
@@ -495,11 +551,11 @@ for (const [locale, more] of Object.entries({
     "account": "Sin registro",
     "terms": "Condiciones de uso",
     "picks": [
-      "Salida",
-      "Desayuno",
-      "Encuentro"
+      "Recogida",
+      "Productos",
+      "Importe"
     ],
-    "intro": "Graba la pantalla mientras te desplazas por un chat o una página web. Recorta la captura larga, difumina los nombres y compártela sin guardarla antes en Fotos.",
+    "intro": "Recorta, oculta datos y anota tus capturas en el iPhone. Compártelas con Captura rápida sin guardarlas en Fotos.",
     "seek": "Elige una función para ir a esa parte.",
     "pinch": "Pellizca para ajustar el marco y arrastra la imagen hasta encuadrarla.",
     "mark": "Anotaciones",
@@ -545,8 +601,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "También puedes importar una grabación de pantalla o seleccionar de arriba abajo entre 2 y 8 capturas que se solapen.",
       "preview": "Vista previa de la captura larga",
-      "record": "Captura con desplazamiento"
-    }
+      "record": "Captura con desplazamiento",
+      "picks": [
+        "Salida",
+        "Desayuno",
+        "Encuentro"
+      ],
+      "view": "Ver pantalla de grabación"
+    },
+    "shortWatch": "Demo de 16 s"
   },
   "fr": {
     "text": "Texte",
@@ -556,11 +619,11 @@ for (const [locale, more] of Object.entries({
     "account": "Sans inscription",
     "terms": "Conditions d’utilisation",
     "picks": [
-      "Départ",
-      "Petit-déjeuner",
-      "Rendez-vous"
+      "Retrait",
+      "Articles",
+      "Montant"
     ],
-    "intro": "Enregistrez l’écran en faisant défiler une discussion ou une page web. Recadrez la capture, floutez les noms et partagez-la sans l’enregistrer dans Photos.",
+    "intro": "Recadrez, masquez et annotez vos captures sur iPhone. Avec Capture rapide, partagez-les sans les enregistrer dans Photos.",
     "seek": "Choisissez une fonction pour accéder à sa séquence.",
     "pinch": "Pincez pour régler le cadre et faites glisser l’image pour la positionner.",
     "mark": "Annotations",
@@ -606,8 +669,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "Vous pouvez aussi importer un enregistrement d’écran ou sélectionner de haut en bas 2 à 8 captures qui se chevauchent.",
       "preview": "Aperçu de la capture longue",
-      "record": "Capture défilante"
-    }
+      "record": "Capture défilante",
+      "picks": [
+        "Départ",
+        "Petit-déjeuner",
+        "Rendez-vous"
+      ],
+      "view": "Voir l’écran d’enregistrement"
+    },
+    "shortWatch": "Démo de 16 s"
   },
   "de": {
     "text": "Text",
@@ -617,11 +687,11 @@ for (const [locale, more] of Object.entries({
     "account": "Ohne Anmeldung",
     "terms": "Nutzungsbedingungen",
     "picks": [
-      "Abfahrt",
-      "Frühstück",
-      "Treffpunkt"
+      "Abholinfos",
+      "Artikel",
+      "Betrag"
     ],
-    "intro": "Nimm den Bildschirm auf, während du durch einen Chat oder eine Webseite scrollst. Schneide den langen Screenshot zu, verpixle Namen und teile ihn direkt, ohne ihn vorher in Fotos zu sichern.",
+    "intro": "Schneide iPhone-Screenshots zu, verpixle Daten und markiere Details. Teile sie per Schnellaufnahme, ohne sie in Fotos zu sichern.",
     "seek": "Wähle eine Funktion, um zur passenden Stelle zu springen.",
     "pinch": "Ändere den Rahmen mit zwei Fingern und ziehe das Bild in Position.",
     "mark": "Markierungen",
@@ -667,8 +737,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "Du kannst auch eine Bildschirmaufnahme importieren oder 2–8 überlappende Screenshots von oben nach unten auswählen.",
       "preview": "Vorschau des langen Screenshots",
-      "record": "Scroll-Screenshot"
-    }
+      "record": "Scroll-Screenshot",
+      "picks": [
+        "Abfahrt",
+        "Frühstück",
+        "Treffpunkt"
+      ],
+      "view": "Aufnahmebildschirm ansehen"
+    },
+    "shortWatch": "16 Sek. Demo"
   },
   "pt-BR": {
     "text": "Texto",
@@ -678,11 +755,11 @@ for (const [locale, more] of Object.entries({
     "account": "Sem cadastro",
     "terms": "Termos de Uso",
     "picks": [
-      "Partida",
-      "Café da manhã",
-      "Encontro"
+      "Retirada",
+      "Itens",
+      "Valor pago"
     ],
-    "intro": "Grave a tela enquanto rola uma conversa ou página da web. Recorte o print longo, desfoque os nomes e compartilhe sem precisar salvar no app Fotos.",
+    "intro": "Recorte, oculte dados e marque capturas de tela no iPhone. Compartilhe pela Captura Rápida sem salvar no Fotos.",
     "seek": "Escolha uma função para ir ao trecho correspondente.",
     "pinch": "Use dois dedos para ajustar a área e arraste a imagem para enquadrar.",
     "mark": "Marcação",
@@ -728,8 +805,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "Você também pode importar uma gravação de tela ou selecionar, de cima para baixo, de 2 a 8 prints com trechos em comum.",
       "preview": "Prévia da captura longa",
-      "record": "Captura com rolagem"
-    }
+      "record": "Captura com rolagem",
+      "picks": [
+        "Partida",
+        "Café da manhã",
+        "Encontro"
+      ],
+      "view": "Ver tela de gravação"
+    },
+    "shortWatch": "Demo de 16 s"
   },
   "it": {
     "text": "Testo",
@@ -739,11 +823,11 @@ for (const [locale, more] of Object.entries({
     "account": "Senza registrazione",
     "terms": "Termini di utilizzo",
     "picks": [
-      "Partenza",
-      "Colazione",
-      "Incontro"
+      "Ritiro",
+      "Articoli",
+      "Importo"
     ],
-    "intro": "Registra lo schermo mentre scorri una chat o una pagina web. Ritaglia lo screenshot lungo, sfoca i nomi e condividilo senza prima salvarlo in Foto.",
+    "intro": "Ritaglia, nascondi i dati e annota le schermate su iPhone. Condividile con Cattura rapida senza salvarle in Foto.",
     "seek": "Scegli una funzione per passare alla scena corrispondente.",
     "pinch": "Regola la cornice con due dita e trascina l’immagine per allinearla.",
     "mark": "Annotazioni",
@@ -789,8 +873,15 @@ for (const [locale, more] of Object.entries({
       ],
       "imports": "Puoi anche importare una registrazione dello schermo o selezionare dall’alto verso il basso da 2 a 8 screenshot parzialmente sovrapposti.",
       "preview": "Anteprima dello screenshot lungo",
-      "record": "Screenshot a scorrimento"
-    }
+      "record": "Screenshot a scorrimento",
+      "picks": [
+        "Partenza",
+        "Colazione",
+        "Incontro"
+      ],
+      "view": "Mostra la schermata di registrazione"
+    },
+    "shortWatch": "Demo di 16 s"
   }
 })) {
   clipShareLocales[locale].more = more;

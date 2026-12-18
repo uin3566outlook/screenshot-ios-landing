@@ -4,26 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fcfbf7">
-  <meta name="description" content="Record as you scroll through a chat or webpage to make one long screenshot. Crop, blur names and share without saving to Photos first.">
-  <meta property="og:title" content="ClipShare · Scrolling screenshots for iPhone · 摘享" />
-  <meta property="og:description" content="Turn a chat or webpage into one long screenshot. 整段聊天或网页，截成一张长图。" />
+  <meta name="description" content="Open screenshots directly in the editor with Quick Capture. Crop, blur and mark them up, then share without saving to Photos first.">
+  <meta property="og:title" content="ClipShare · 摘享" />
+  <meta property="og:description" content="Crop, mark up and share screenshots without saving to Photos first. 截图，只发重点。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://clipshare.airapplab.com/" />
-  <meta property="og:image" content="https://clipshare.airapplab.com/assets/clipshare-share-card.jpg?v=scroll-1" />
+  <meta property="og:image" content="https://clipshare.airapplab.com/assets/clipshare-share-card.jpg?v=focus-11" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="ClipShare · 摘享 — a long screenshot of a conversation and an enlarged detail." />
+  <meta property="og:image:alt" content="ClipShare · 摘享 — crop, mark up and share a screenshot on iPhone." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="apple-itunes-app" content="app-id=6819757436" />
   <link rel="canonical" href="https://clipshare.airapplab.com/" />
   <link rel="apple-touch-icon" href="assets/app-icon-008ab77b.png" />
-  <title>ClipShare · Scrolling screenshots and quick crops for iPhone</title>
+  <title>ClipShare · Share the point.</title>
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css?v=scroll-1">
-  <script src="player.js?v=scroll-1" defer></script>
-  <script src="localize/copy.js?v=scroll-1" defer></script>
-  <script src="localize/details.js?v=scroll-1" defer></script>
-  <script src="language.js?v=scroll-1" defer></script>
+  <link rel="stylesheet" href="style.css?v=focus-11">
+  <script src="player.js?v=focus-11" defer></script>
+  <script src="localize/copy.js?v=focus-11" defer></script>
+  <script src="localize/details.js?v=focus-11" defer></script>
+  <script src="language.js?v=focus-11" defer></script>
   <noscript><style>.menu-button,.locale,.chapters,.demo-intro p{display:none!important}.art{margin-bottom:30px}</style></noscript>
 </head>
 <body id="top">
@@ -31,7 +31,6 @@
     <div class="shell header">
       <a class="brand" href="#main"><img src="icon.png" width="34" height="34" alt=""><span data-i18n="brand">ClipShare</span></a>
       <nav data-i18n-label="nav" aria-label="Page navigation" id="navigation">
-        <a href="#scrolling" data-i18n="more.scroll.label">Scrolling screenshots</a>
         <a href="#demo" data-i18n="more.video">Demo</a>
         <a href="#features" data-i18n="features">Features</a>
         <a href="#faq" data-i18n="more.faq">FAQ</a>
@@ -63,47 +62,31 @@
     <section class="hero" aria-labelledby="title">
       <div class="shell hero-layout">
         <div class="intro">
-          <div class="release"><bdi>1.1</bdi><span data-i18n="more.scroll.label">Scrolling screenshots</span></div>
-          <h1 id="title"><span data-i18n="hero.0">One long chat.</span> <em data-i18n="hero.1">One screenshot.</em></h1>
-          <p class="lead" data-i18n="more.intro">Record as you scroll through a chat or webpage to make one long screenshot. Crop, blur names and share without saving to Photos first.</p>
+          <h1 id="title"><span data-i18n="hero.0">Capture.</span> <em data-i18n="hero.1">Share the point.</em></h1>
+          <p class="lead" data-i18n="more.intro">Open screenshots directly in the editor with Quick Capture. Crop, blur and mark them up, then share without saving to Photos first.</p>
           <div class="hero-actions">
             <a class="button primary" data-i18n-label="download" href="https://apps.apple.com/app/id6819757436"><i class="ic Apple" aria-hidden="true"></i><span data-i18n="download">Download on the App Store</span><span class="short" aria-hidden="true">App Store</span></a>
-            <a class="button secondary" href="#scrolling"><span data-i18n="more.scroll.how">How it works</span><i class="ic ChevronDown" aria-hidden="true"></i></a>
+            <a class="button secondary" href="#demo" data-i18n-label="watch"><i class="ic Play" aria-hidden="true"></i><span data-i18n="more.shortWatch">16-sec demo</span></a>
           </div>
           <div class="compatibility"><i class="ic Smartphone" aria-hidden="true"></i><bdi>iOS 17+</bdi><span data-i18n="duo">Compatible with iPhone Duo</span><span data-i18n="more.account">No sign-up</span></div>
         </div>
-        <div class="tryout" data-active="top">
-          <div class="art" id="chat-preview" dir="ltr">
+        <div class="tryout order" data-active="top">
+          <div class="art" id="favorite-preview" dir="ltr">
             <div class="phone">
-              <img data-local-media="scroll-preview" src="media/en/scroll-preview.webp" width="1206" height="2622" data-i18n-alt="more.scroll.preview" alt="Long screenshot preview" fetchpriority="high">
+              <img data-local-media="order" src="media/en/order.webp" width="851" height="1848" alt="" fetchpriority="high">
               <div class="focus-window"></div>
             </div>
             <div class="result" aria-live="polite" aria-atomic="true">
-              <div class="clipping"><img data-local-media="scroll-preview" src="media/en/scroll-preview.webp" width="1206" height="2622" alt="Train time" fetchpriority="high"></div>
+              <div class="clipping"><img data-local-media="order" src="media/en/order.webp" width="851" height="1848" alt="Pickup info" fetchpriority="high"></div>
               <span class="grip nw"></span><span class="grip ne"></span><span class="grip sw"></span><span class="grip se"></span>
             </div>
           </div>
-          <div class="chat-picker" role="group" aria-label="Long screenshot preview" data-i18n-label="more.scroll.preview" hidden>
-            <button type="button" data-detail="top" aria-controls="chat-preview" aria-pressed="true"><i class="ic TicketCheck" aria-hidden="true"></i><span data-i18n="more.picks.0">Train time</span></button>
-            <button type="button" data-detail="middle" aria-controls="chat-preview" aria-pressed="false"><i class="ic Coffee" aria-hidden="true"></i><span data-i18n="more.picks.1">Breakfast</span></button>
-            <button type="button" data-detail="bottom" aria-controls="chat-preview" aria-pressed="false"><svg aria-hidden="true" class="pin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg><span data-i18n="more.picks.2">Meetup</span></button>
+          <div class="detail-picker" role="group" aria-label="Favorites" data-i18n-label="favorite.0" hidden>
+            <button type="button" data-detail="top" aria-controls="favorite-preview" aria-pressed="true"><i class="ic TicketCheck" aria-hidden="true"></i><span data-i18n="more.picks.0">Pickup info</span></button>
+            <button type="button" data-detail="items" aria-controls="favorite-preview" aria-pressed="false"><i class="ic Coffee" aria-hidden="true"></i><span data-i18n="more.picks.1">Items</span></button>
+            <button type="button" data-detail="bottom" aria-controls="favorite-preview" aria-pressed="false"><i class="ic ReceiptText" aria-hidden="true"></i><span data-i18n="more.picks.2">Payment</span></button>
           </div>
         </div>
-      </div>
-    </section>
-
-    <section id="scrolling" class="shell scrolling" aria-labelledby="scrolling-title">
-      <div class="guide">
-        <h2 id="scrolling-title" data-i18n="more.scroll.how">How it works</h2>
-        <ol role="list">
-          <li data-i18n="more.scroll.steps.0">Open Scrolling Screenshot in ClipShare, tap Start Recording and confirm the system prompt.</li>
-          <li data-i18n="more.scroll.steps.1">Switch to the app you want to capture and scroll slowly in one direction.</li>
-          <li data-i18n="more.scroll.steps.2">Stop recording and return to ClipShare. Your iPhone stitches the image together. Double-tap to zoom in, then crop, mark up and share.</li>
-        </ol>
-        <p data-i18n="more.scroll.imports">You can also import a screen recording or select 2–8 overlapping screenshots in order from top to bottom.</p>
-      </div>
-      <div class="recording">
-        <img data-local-media="scroll-record" src="media/en/scroll-record.webp" width="804" height="1748" loading="lazy" decoding="async" data-i18n-alt="more.scroll.record" alt="Scrolling Screenshot">
       </div>
     </section>
 
@@ -140,6 +123,42 @@
     </section>
     <section id="features" class="shell features" aria-labelledby="features-title">
       <h2 id="features-title" data-i18n="features">Features</h2>
+      <article id="scrolling" class="scrolling" aria-labelledby="scrolling-title">
+        <div class="guide">
+          <div class="release"><bdi>1.1</bdi><span data-i18n="more.scroll.label">Scrolling screenshots</span></div>
+          <h3 id="scrolling-title" data-i18n="more.scroll.how">How it works</h3>
+          <ol role="list">
+            <li data-i18n="more.scroll.steps.0">Open Scrolling Screenshot in ClipShare, tap Start Recording and confirm the system prompt.</li>
+            <li data-i18n="more.scroll.steps.1">Switch to the app you want to capture and scroll slowly in one direction.</li>
+            <li data-i18n="more.scroll.steps.2">Stop recording and return to ClipShare. Your iPhone stitches the image together. Double-tap to zoom in, then crop, mark up and share.</li>
+          </ol>
+          <p data-i18n="more.scroll.imports">You can also import a screen recording or select 2–8 overlapping screenshots in order from top to bottom.</p>
+          <button type="button" class="recording-link" popovertarget="recording">
+            <i class="ic Smartphone" aria-hidden="true"></i><span data-i18n="more.scroll.view">View recording screen</span>
+          </button>
+          <div id="recording" popover>
+            <img data-local-media="scroll-record" src="media/en/scroll-record.webp" width="804" height="1748" loading="lazy" decoding="async" data-i18n-alt="more.scroll.record" alt="Scrolling Screenshot">
+            <button type="button" popovertarget="recording" popovertargetaction="hide" data-i18n-label="close" aria-label="Close"><i class="ic X" aria-hidden="true"></i></button>
+          </div>
+        </div>
+        <div class="tryout chat" data-active="top">
+          <div class="art" id="chat-preview" dir="ltr">
+            <div class="phone">
+              <img data-local-media="scroll-preview" src="media/en/scroll-preview.webp" width="1206" height="2622" data-i18n-alt="more.scroll.preview" alt="Long screenshot preview" loading="lazy" decoding="async">
+              <div class="focus-window"></div>
+            </div>
+            <div class="result" aria-live="polite" aria-atomic="true">
+              <div class="clipping"><img data-local-media="scroll-preview" src="media/en/scroll-preview.webp" width="1206" height="2622" alt="Train time" loading="lazy" decoding="async"></div>
+              <span class="grip nw"></span><span class="grip ne"></span><span class="grip sw"></span><span class="grip se"></span>
+            </div>
+          </div>
+          <div class="detail-picker" role="group" aria-label="Long screenshot preview" data-i18n-label="more.scroll.preview" hidden>
+            <button type="button" data-detail="top" aria-controls="chat-preview" aria-pressed="true"><i class="ic TicketCheck" aria-hidden="true"></i><span data-i18n="more.scroll.picks.0">Train time</span></button>
+            <button type="button" data-detail="middle" aria-controls="chat-preview" aria-pressed="false"><i class="ic Coffee" aria-hidden="true"></i><span data-i18n="more.scroll.picks.1">Breakfast</span></button>
+            <button type="button" data-detail="bottom" aria-controls="chat-preview" aria-pressed="false"><svg aria-hidden="true" class="pin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg><span data-i18n="more.scroll.picks.2">Meetup</span></button>
+          </div>
+        </div>
+      </article>
       <div class="grid">
         <article id="shortcuts" class="card shortcut">
           <div class="feature-copy">

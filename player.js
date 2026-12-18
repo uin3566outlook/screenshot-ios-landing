@@ -1,21 +1,26 @@
 (() => {
   const one = selector => document.querySelector(selector);
-  const stage = one('.tryout');
-  const cut = one('.result');
-  const preview = cut.querySelector('img');
-  const choices = [...document.querySelectorAll('[data-detail]')];
-  function showSelection(choice) {
-    for (const button of choices) button.setAttribute('aria-pressed', String(button === choice));
-    const changed = stage.dataset.active !== choice.dataset.detail;
-    stage.dataset.active = choice.dataset.detail;
-    preview.alt = choice.textContent.trim();
-    if (changed && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
-      cut.animate([{opacity:.45,scale:.88,translate:'8% 0'},{opacity:1,scale:1.025,offset:.73},{scale:1,translate:'0 0'}],
-        {duration:360,easing:'cubic-bezier(.21,.8,.4,1)'});
+  for (const stage of document.querySelectorAll('.tryout')) {
+    const cut = stage.querySelector('.result');
+    const preview = cut.querySelector('img');
+    const choices = stage.querySelectorAll('[data-detail]');
+    function showSelection(choice) {
+      for (const button of choices) button.setAttribute('aria-pressed', String(button === choice));
+      const changed = stage.dataset.active !== choice.dataset.detail;
+      stage.dataset.active = choice.dataset.detail;
+      preview.alt = choice.textContent.trim();
+      if (changed && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+        cut.animate([{opacity:.45,scale:.88,translate:'8% 0'},{opacity:1,scale:1.025,offset:.73},{scale:1,translate:'0 0'}],
+          {duration:360,easing:'cubic-bezier(.21,.8,.4,1)'});
+      }
     }
+    choices.forEach(button=>button.addEventListener('click',()=>showSelection(button)));
+    stage.querySelector('.detail-picker').hidden = false;
+    document.addEventListener('clipshare-language',()=>{
+      preview.alt = stage.querySelector('[aria-pressed="true"]').textContent.trim();
+    });
   }
-  choices.forEach(button=>button.addEventListener('click',()=>showSelection(button)));
-  one('.chat-picker').hidden = false;
+
   const menu = one('.menu-button');
   function menuOpen(next) {
     menu.setAttribute('aria-expanded',String(next));
@@ -68,6 +73,7 @@
     pending=Number(button.dataset.start);
     applySeek();play();
   });
+  one('.hero-actions .secondary').addEventListener('click',()=>{pending=0;applySeek();play();});
   progress.addEventListener('input',()=>{
     pending=Number(progress.value);
     if(video.readyState) applySeek();
@@ -103,7 +109,6 @@
     pending=undefined;
     const picker=one('.language-select');
     one('#selected-language').textContent=picker.selectedOptions[0].text;
-    showSelection(choices.find(button=>button.getAttribute('aria-pressed')==='true'));
     syncButtons();syncChapters();
   });
   one('.console').hidden=false;
