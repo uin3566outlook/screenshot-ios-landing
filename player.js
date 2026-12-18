@@ -3,11 +3,11 @@
   const stage = one('.tryout');
   const cut = one('.result');
   const preview = cut.querySelector('img');
-  const choices = [...document.querySelectorAll('[data-favorite]')];
+  const choices = [...document.querySelectorAll('[data-detail]')];
   function showSelection(choice) {
     for (const button of choices) button.setAttribute('aria-pressed', String(button === choice));
-    const changed = stage.dataset.active !== choice.dataset.favorite;
-    stage.dataset.active = choice.dataset.favorite;
+    const changed = stage.dataset.active !== choice.dataset.detail;
+    stage.dataset.active = choice.dataset.detail;
     preview.alt = choice.textContent.trim();
     if (changed && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
       cut.animate([{opacity:.45,scale:.88,translate:'8% 0'},{opacity:1,scale:1.025,offset:.73},{scale:1,translate:'0 0'}],
@@ -15,7 +15,7 @@
     }
   }
   choices.forEach(button=>button.addEventListener('click',()=>showSelection(button)));
-  one('.favorite-picker').hidden = false;
+  one('.chat-picker').hidden = false;
   const menu = one('.menu-button');
   function menuOpen(next) {
     menu.setAttribute('aria-expanded',String(next));
@@ -68,7 +68,6 @@
     pending=Number(button.dataset.start);
     applySeek();play();
   });
-  one('.secondary').addEventListener('click',()=>{pending=0;applySeek();play();});
   progress.addEventListener('input',()=>{
     pending=Number(progress.value);
     if(video.readyState) applySeek();

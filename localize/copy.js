@@ -2,21 +2,14 @@ const clipShareLocales = {
   "en": {
     "language": "Choose language",
     "hero": [
-      "Capture.",
-      "Share the point.",
-      "Save a crop once, then apply it in a tap."
+      "One long chat.",
+      "One screenshot."
     ],
-    "watch": "Watch the 16-sec demo",
     "favorite": [
       "Favorites",
       "Crop once.",
       "Reuse it next time.",
       "Apply saved crops and annotations to screenshots of the same size."
-    ],
-    "choices": [
-      "Top",
-      "Items",
-      "Payment"
     ],
     "crop": [
       "Two-finger crop",
@@ -43,11 +36,11 @@ const clipShareLocales = {
     ],
     "history": [
       "History",
-      "Find past exports.",
-      "Pick up where you left off.",
-      "Open a saved or shared image from local history to edit or share it again."
+      "Switch screenshots.",
+      "Keep your edits.",
+      "Open a new screenshot while editing and the previous image stays in local history with your changes, even if you haven’t shared it."
     ],
-    "demo": "See ClipShare in 16 seconds",
+    "demo": "Quick Capture in 16 seconds",
     "player": [
       "Play",
       "Pause",
@@ -99,7 +92,7 @@ const clipShareLocales = {
     "download": "Download on the App Store",
     "support": "Support",
     "privacy": "Privacy Policy",
-    "title": "ClipShare · Share the point.",
+    "title": "ClipShare · Scrolling screenshots and quick crops for iPhone",
     "heroAlt": "Crop editor and a close-up of three saved favorites",
     "favoriteAlt": [
       "Favorites rail with top crop selected",
@@ -119,21 +112,14 @@ const clipShareLocales = {
   "zh-Hans": {
     "language": "切换语言",
     "hero": [
-      "截图，",
-      "只发重点。",
-      "裁剪范围可以收藏，下次一键套用。"
+      "整段聊天，",
+      "一张长图。"
     ],
-    "watch": "看 16 秒演示",
     "favorite": [
       "收藏",
       "裁一次，",
       "下次直接套用。",
       "同尺寸截图，裁剪和标注一并复用。"
-    ],
-    "choices": [
-      "顶部",
-      "明细",
-      "付款"
     ],
     "crop": [
       "双指裁剪",
@@ -160,11 +146,11 @@ const clipShareLocales = {
     ],
     "history": [
       "历史记录",
-      "之前的摘图，",
-      "翻开历史就能找。",
-      "分享或保存后的成品留在本机历史，可重新编辑或分享。"
+      "编辑到一半，",
+      "也能换张图。",
+      "编辑时打开新截图，上一张图和当时的修改会自动留在本机历史里，没分享也能找回。"
     ],
-    "demo": "16 秒看完摘享",
+    "demo": "16 秒看懂极速截图",
     "player": [
       "播放",
       "暂停",
@@ -216,7 +202,7 @@ const clipShareLocales = {
     "download": "在 App Store 下载",
     "support": "支持",
     "privacy": "隐私政策",
-    "title": "摘享 · 只发重点。",
+    "title": "摘享 · iPhone 滚动截图、长图拼接与快速裁剪",
     "heroAlt": "双指裁剪 · 收藏",
     "favoriteAlt": [
       "收藏 · 顶部",
@@ -236,21 +222,14 @@ const clipShareLocales = {
   "zh-Hant": {
     "language": "切換語言",
     "hero": [
-      "截圖，",
-      "只發重點。",
-      "把裁切範圍加到收藏，下次一鍵套用。"
+      "整段對話，",
+      "一張長圖。"
     ],
-    "watch": "看 16 秒示範",
     "favorite": [
       "收藏",
       "裁一次，",
       "下次直接套用。",
       "同尺寸截圖可以沿用裁切和標註。"
-    ],
-    "choices": [
-      "頂部",
-      "明細",
-      "付款"
     ],
     "crop": [
       "雙指裁切",
@@ -267,7 +246,7 @@ const clipShareLocales = {
     ],
     "share": [
       "直接分享，相簿不留圖。",
-      "用「極速截圖」分享，截圖不存入相簿。"
+      "用「快速截圖」分享，截圖不存入相簿。"
     ],
     "widget": [
       "小工具",
@@ -277,11 +256,11 @@ const clipShareLocales = {
     ],
     "history": [
       "歷史記錄",
-      "之前的摘圖，",
-      "打開歷史就找得到。",
-      "分享或儲存的成品留在本機，可再次編輯或分享。"
+      "編輯到一半，",
+      "也能換張圖。",
+      "編輯時開啟新截圖，上一張圖片和當時的修改會自動留在本機歷史記錄中，還沒分享也能找回。"
     ],
-    "demo": "16 秒看完摘享",
+    "demo": "16 秒看懂快速截圖",
     "player": [
       "播放",
       "暫停",
@@ -316,7 +295,7 @@ const clipShareLocales = {
         "下次套用。"
       ],
       [
-        "極速截圖",
+        "快速截圖",
         "直接分享，",
         "相簿不留圖。"
       ],
@@ -333,7 +312,7 @@ const clipShareLocales = {
     "download": "從 App Store 下載",
     "support": "支援",
     "privacy": "隱私政策",
-    "title": "摘享 · 只發重點。",
+    "title": "摘享 · iPhone 捲動截圖、長圖拼接與快速裁切",
     "heroAlt": "雙指裁切 · 收藏",
     "favoriteAlt": [
       "收藏 · 頂部",
@@ -353,21 +332,14 @@ const clipShareLocales = {
   "ja": {
     "language": "言語を選択",
     "hero": [
-      "スクショして、",
-      "要点だけシェア。",
-      "切り抜き範囲を保存して、次もワンタップで適用。"
+      "長い会話も、",
+      "スクショ1枚に。"
     ],
-    "watch": "16秒のデモを見る",
     "favorite": [
       "お気に入り",
       "一度切り抜けば、",
       "次から使い回せる。",
       "同じサイズのスクショに、切り抜きと注釈をまとめて適用。"
-    ],
-    "choices": [
-      "上部",
-      "明細",
-      "支払い"
     ],
     "crop": [
       "2本指で切り抜き",
@@ -394,11 +366,11 @@ const clipShareLocales = {
     ],
     "history": [
       "履歴",
-      "前の画像も、",
-      "履歴からすぐに。",
-      "保存・共有した画像を端末の履歴から開き、再編集や再共有ができます。"
+      "次のスクショを開いても、",
+      "編集内容はそのまま。",
+      "編集中に新しいスクショを開くと、共有前でも前の画像と編集内容が端末の履歴に残ります。"
     ],
-    "demo": "16秒でわかるClipShare",
+    "demo": "16秒でわかるクイック撮影",
     "player": [
       "再生",
       "一時停止",
@@ -450,7 +422,7 @@ const clipShareLocales = {
     "download": "App Store からダウンロード",
     "support": "サポート",
     "privacy": "プライバシーポリシー",
-    "title": "ClipShare · 要点だけシェア。",
+    "title": "ClipShare · iPhoneでスクロール撮影とスクショの切り取り",
     "heroAlt": "2本指で切り抜き · お気に入り",
     "favoriteAlt": [
       "お気に入り · 上部",
@@ -470,21 +442,14 @@ const clipShareLocales = {
   "ko": {
     "language": "언어 선택",
     "hero": [
-      "캡처하고,",
-      "핵심만 공유하세요.",
-      "자르기 영역을 저장하고 다음에도 한 번에 적용하세요."
+      "긴 대화도",
+      "한 장에 담아요"
     ],
-    "watch": "16초 영상 보기",
     "favorite": [
       "즐겨찾기",
       "한 번 자르고,",
       "다음에도 그대로.",
       "같은 크기의 스크린샷에 자르기와 주석을 함께 적용하세요."
-    ],
-    "choices": [
-      "상단",
-      "내역",
-      "결제"
     ],
     "crop": [
       "두 손가락 자르기",
@@ -511,11 +476,11 @@ const clipShareLocales = {
     ],
     "history": [
       "기록",
-      "이전에 내보낸 이미지,",
-      "기록에서 다시 열기.",
-      "저장하거나 공유한 이미지를 기기 내 기록에서 다시 편집하거나 공유하세요."
+      "새 스크린샷을 열어도",
+      "편집 내용은 그대로.",
+      "편집 중에 새 스크린샷을 열면 공유 전이라도 이전 이미지와 편집 내용이 기기 기록에 남습니다."
     ],
-    "demo": "16초로 보는 ClipShare",
+    "demo": "16초로 보는 빠른 캡처",
     "player": [
       "재생",
       "일시 정지",
@@ -567,7 +532,7 @@ const clipShareLocales = {
     "download": "App Store에서 다운로드",
     "support": "지원",
     "privacy": "개인정보 처리방침",
-    "title": "ClipShare · 핵심만 공유하세요.",
+    "title": "ClipShare · iPhone 스크롤 캡처와 빠른 자르기",
     "heroAlt": "두 손가락 자르기 · 즐겨찾기",
     "favoriteAlt": [
       "즐겨찾기 · 상단",
@@ -587,21 +552,14 @@ const clipShareLocales = {
   "id": {
     "language": "Pilih bahasa",
     "hero": [
-      "Ambil cuplikan.",
-      "Bagikan intinya.",
-      "Simpan area potong dan terapkan lagi dengan sekali ketuk."
+      "Seluruh obrolan.",
+      "Satu gambar."
     ],
-    "watch": "Lihat demo 16 detik",
     "favorite": [
       "Favorit",
       "Potong sekali.",
       "Pakai lagi nanti.",
       "Terapkan potongan dan anotasi yang tersimpan ke cuplikan berukuran sama."
-    ],
-    "choices": [
-      "Atas",
-      "Rincian",
-      "Bayar"
     ],
     "crop": [
       "Potong dengan dua jari",
@@ -628,11 +586,11 @@ const clipShareLocales = {
     ],
     "history": [
       "Riwayat",
-      "Temukan ekspor lama.",
-      "Lanjutkan dari riwayat.",
-      "Buka kembali hasil yang disimpan atau dibagikan dari riwayat di perangkat."
+      "Ganti gambar.",
+      "Suntingan tetap ada.",
+      "Jika Anda membuka tangkapan layar baru saat menyunting, gambar sebelumnya dan perubahannya tetap ada di riwayat lokal meski belum dibagikan."
     ],
-    "demo": "Kenali ClipShare dalam 16 detik",
+    "demo": "Tangkap Cepat dalam 16 detik",
     "player": [
       "Putar",
       "Jeda",
@@ -684,7 +642,7 @@ const clipShareLocales = {
     "download": "Unduh di App Store",
     "support": "Dukungan",
     "privacy": "Kebijakan Privasi",
-    "title": "ClipShare · Bagikan intinya.",
+    "title": "ClipShare · Tangkapan layar panjang di iPhone",
     "heroAlt": "Potong dengan dua jari · Favorit",
     "favoriteAlt": [
       "Favorit · Atas",
@@ -704,21 +662,14 @@ const clipShareLocales = {
   "th": {
     "language": "เลือกภาษา",
     "hero": [
-      "จับภาพหน้าจอ",
-      "แชร์เฉพาะส่วนสำคัญ",
-      "บันทึกกรอบครอบตัดไว้ แล้วนำมาใช้ซ้ำได้ในครั้งเดียว"
+      "แชตยาว ๆ",
+      "ในภาพเดียว"
     ],
-    "watch": "ดูเดโม 16 วินาที",
     "favorite": [
       "รายการโปรด",
       "ครอบตัดครั้งเดียว",
       "ครั้งหน้าใช้ซ้ำได้",
       "ใช้กรอบครอบตัดและคำอธิบายเดิมกับภาพหน้าจอขนาดเดียวกัน"
-    ],
-    "choices": [
-      "ส่วนบน",
-      "รายการ",
-      "ชำระเงิน"
     ],
     "crop": [
       "ครอบตัดด้วยสองนิ้ว",
@@ -745,11 +696,11 @@ const clipShareLocales = {
     ],
     "history": [
       "ประวัติ",
-      "หาภาพที่ส่งออกไว้",
-      "จากประวัติบนเครื่อง",
-      "เปิดภาพที่เคยบันทึกหรือแชร์ เพื่อแก้ไขหรือแชร์อีกครั้ง"
+      "เปลี่ยนภาพได้",
+      "ยังเก็บสิ่งที่แก้ไว้",
+      "เมื่อเปิดภาพหน้าจอใหม่ระหว่างแก้ไข ภาพก่อนหน้าและสิ่งที่แก้ไขจะอยู่ในประวัติบนเครื่องแม้ยังไม่ได้แชร์"
     ],
-    "demo": "รู้จัก ClipShare ใน 16 วินาที",
+    "demo": "ดูวิธีจับภาพด่วนใน 16 วินาที",
     "player": [
       "เล่น",
       "หยุดชั่วคราว",
@@ -801,7 +752,7 @@ const clipShareLocales = {
     "download": "ดาวน์โหลดบน App Store",
     "support": "การสนับสนุน",
     "privacy": "นโยบายความเป็นส่วนตัว",
-    "title": "ClipShare · แชร์เฉพาะส่วนสำคัญ",
+    "title": "ClipShare · จับภาพหน้าจอแบบยาวบน iPhone",
     "heroAlt": "ครอบตัดด้วยสองนิ้ว · รายการโปรด",
     "favoriteAlt": [
       "รายการโปรด · ส่วนบน",
@@ -821,21 +772,14 @@ const clipShareLocales = {
   "ar": {
     "language": "اختيار اللغة",
     "hero": [
-      "التقط الشاشة.",
-      "شارك ما يهمّ.",
-      "احفظ إطار القصّ وأعد تطبيقه بلمسة واحدة."
+      "محادثة كاملة",
+      "في لقطة واحدة"
     ],
-    "watch": "شاهد العرض في ١٦ ثانية",
     "favorite": [
       "المفضلة",
       "قصّ مرة واحدة.",
       "واستخدمه مجددًا.",
       "أعد تطبيق القصّ والتعليقات على لقطات الشاشة بالحجم نفسه."
-    ],
-    "choices": [
-      "الأعلى",
-      "التفاصيل",
-      "الدفع"
     ],
     "crop": [
       "القصّ بإصبعين",
@@ -862,11 +806,11 @@ const clipShareLocales = {
     ],
     "history": [
       "السجل",
-      "اعثر على الصور السابقة.",
-      "وتابع من حيث توقفت.",
-      "افتح الصور المحفوظة أو المشارَكة من السجل على جهازك لتحريرها أو مشاركتها مجددًا."
+      "انتقل إلى لقطة جديدة",
+      "واحتفظ بتعديلاتك",
+      "إذا فتحت لقطة جديدة أثناء التعديل، تبقى الصورة السابقة مع تعديلاتك في السجل المحلي حتى إن لم تشاركها بعد."
     ],
-    "demo": "تعرّف على ClipShare في ١٦ ثانية",
+    "demo": "الالتقاط السريع في ١٦ ثانية",
     "player": [
       "تشغيل",
       "إيقاف مؤقت",
@@ -918,7 +862,7 @@ const clipShareLocales = {
     "download": "تنزيل من App Store",
     "support": "الدعم",
     "privacy": "سياسة الخصوصية",
-    "title": "ClipShare · شارك ما يهمّ.",
+    "title": "ClipShare · لقطات شاشة طويلة على iPhone",
     "heroAlt": "القصّ بإصبعين · المفضلة",
     "favoriteAlt": [
       "المفضلة · الأعلى",
@@ -938,21 +882,14 @@ const clipShareLocales = {
   "es": {
     "language": "Elegir idioma",
     "hero": [
-      "Haz una captura.",
-      "Comparte lo esencial.",
-      "Guarda un recorte y vuelve a aplicarlo con un toque."
+      "Todo el chat.",
+      "Una sola captura."
     ],
-    "watch": "Ver demo de 16 s",
     "favorite": [
       "Favoritos",
       "Recorta una vez.",
       "Reutilízalo después.",
       "Aplica los recortes y las anotaciones a capturas del mismo tamaño."
-    ],
-    "choices": [
-      "Arriba",
-      "Detalle",
-      "Pago"
     ],
     "crop": [
       "Recorte con dos dedos",
@@ -979,11 +916,11 @@ const clipShareLocales = {
     ],
     "history": [
       "Historial",
-      "Encuentra tus capturas.",
-      "Retoma la edición.",
-      "Vuelve a editar o compartir desde el historial local las imágenes que guardaste o compartiste."
+      "Cambia de captura.",
+      "Conserva los cambios.",
+      "Si abres otra captura mientras editas, la imagen anterior se queda en el historial local con tus cambios, aunque aún no la hayas compartido."
     ],
-    "demo": "ClipShare en 16 segundos",
+    "demo": "Captura rápida en 16 segundos",
     "player": [
       "Reproducir",
       "Pausar",
@@ -1035,7 +972,7 @@ const clipShareLocales = {
     "download": "Descargar en App Store",
     "support": "Soporte",
     "privacy": "Política de privacidad",
-    "title": "ClipShare · Comparte lo esencial.",
+    "title": "ClipShare · Capturas con desplazamiento en el iPhone",
     "heroAlt": "Recorte con dos dedos · Favoritos",
     "favoriteAlt": [
       "Favoritos · Arriba",
@@ -1055,21 +992,14 @@ const clipShareLocales = {
   "fr": {
     "language": "Choisir la langue",
     "hero": [
-      "Faites une capture.",
-      "Partagez l’essentiel.",
-      "Enregistrez un recadrage et réappliquez-le d’un geste."
+      "Toute la discussion.",
+      "Une seule capture."
     ],
-    "watch": "Voir la démo de 16 s",
     "favorite": [
       "Favoris",
       "Recadrez une fois.",
       "Réutilisez ensuite.",
       "Appliquez le recadrage et les annotations à des captures de même taille."
-    ],
-    "choices": [
-      "Haut",
-      "Détails",
-      "Paiement"
     ],
     "crop": [
       "Recadrage à deux doigts",
@@ -1096,11 +1026,11 @@ const clipShareLocales = {
     ],
     "history": [
       "Historique",
-      "Retrouvez vos exports.",
-      "Reprenez vos retouches.",
-      "Rouvrez un export enregistré ou partagé depuis l’historique sur cet appareil."
+      "Changez d’image.",
+      "Gardez vos retouches.",
+      "Si vous ouvrez une nouvelle capture en cours de retouche, la précédente reste dans l’historique local avec vos modifications, même avant le partage."
     ],
-    "demo": "ClipShare en 16 secondes",
+    "demo": "Capture rapide en 16 secondes",
     "player": [
       "Lire",
       "Pause",
@@ -1152,7 +1082,7 @@ const clipShareLocales = {
     "download": "Télécharger sur l’App Store",
     "support": "Assistance",
     "privacy": "Politique de confidentialité",
-    "title": "ClipShare · Partagez l’essentiel.",
+    "title": "ClipShare · Captures défilantes et recadrage sur iPhone",
     "heroAlt": "Recadrage à deux doigts · Favoris",
     "favoriteAlt": [
       "Favoris · Haut",
@@ -1172,21 +1102,14 @@ const clipShareLocales = {
   "de": {
     "language": "Sprache wählen",
     "hero": [
-      "Screenshot machen.",
-      "Das Wichtige teilen.",
-      "Ausschnitt speichern und beim nächsten Mal antippen."
+      "Ein ganzer Chat.",
+      "Ein Screenshot."
     ],
-    "watch": "16-Sekunden-Demo ansehen",
     "favorite": [
       "Favoriten",
       "Einmal zuschneiden.",
       "Einfach wiederverwenden.",
       "Gespeicherte Ausschnitte und Markierungen auf gleich große Screenshots anwenden."
-    ],
-    "choices": [
-      "Oben",
-      "Details",
-      "Zahlung"
     ],
     "crop": [
       "Zuschnitt mit zwei Fingern",
@@ -1213,11 +1136,11 @@ const clipShareLocales = {
     ],
     "history": [
       "Verlauf",
-      "Frühere Exporte finden.",
-      "Einfach weiterbearbeiten.",
-      "Gespeicherte oder geteilte Bilder im lokalen Verlauf öffnen, bearbeiten oder erneut teilen."
+      "Neues Bild öffnen.",
+      "Änderungen behalten.",
+      "Öffnest du beim Bearbeiten einen neuen Screenshot, bleibt das vorherige Bild samt Änderungen im lokalen Verlauf, auch wenn du es noch nicht geteilt hast."
     ],
-    "demo": "ClipShare in 16 Sekunden",
+    "demo": "Schnellaufnahme in 16 Sekunden",
     "player": [
       "Abspielen",
       "Pausieren",
@@ -1269,7 +1192,7 @@ const clipShareLocales = {
     "download": "Im App Store laden",
     "support": "Support",
     "privacy": "Datenschutzerklärung",
-    "title": "ClipShare · Das Wichtige teilen.",
+    "title": "ClipShare · Scroll-Screenshots auf dem iPhone",
     "heroAlt": "Zuschnitt mit zwei Fingern · Favoriten",
     "favoriteAlt": [
       "Favoriten · Oben",
@@ -1289,21 +1212,14 @@ const clipShareLocales = {
   "pt-BR": {
     "language": "Escolher idioma",
     "hero": [
-      "Capture a tela.",
-      "Compartilhe o essencial.",
-      "Salve um recorte e aplique novamente com um toque."
+      "A conversa toda.",
+      "Um único print."
     ],
-    "watch": "Ver demonstração de 16 s",
     "favorite": [
       "Favoritos",
       "Recorte uma vez.",
       "Reutilize depois.",
       "Aplique recortes e anotações a capturas do mesmo tamanho."
-    ],
-    "choices": [
-      "Topo",
-      "Itens",
-      "Pagamento"
     ],
     "crop": [
       "Recorte com dois dedos",
@@ -1330,11 +1246,11 @@ const clipShareLocales = {
     ],
     "history": [
       "Histórico",
-      "Encontre capturas anteriores.",
-      "Retome a edição.",
-      "Reabra imagens salvas ou compartilhadas no histórico local para editar ou compartilhar novamente."
+      "Mude de print.",
+      "Mantenha as edições.",
+      "Se você abrir outro print enquanto edita, a imagem anterior fica no histórico local com as alterações, mesmo antes de compartilhar."
     ],
-    "demo": "ClipShare em 16 segundos",
+    "demo": "Captura Rápida em 16 segundos",
     "player": [
       "Reproduzir",
       "Pausar",
@@ -1386,7 +1302,7 @@ const clipShareLocales = {
     "download": "Baixar na App Store",
     "support": "Suporte",
     "privacy": "Política de Privacidade",
-    "title": "ClipShare · Compartilhe o essencial.",
+    "title": "ClipShare · Captura de tela longa no iPhone",
     "heroAlt": "Recorte com dois dedos · Favoritos",
     "favoriteAlt": [
       "Favoritos · Topo",
@@ -1406,21 +1322,14 @@ const clipShareLocales = {
   "it": {
     "language": "Scegli lingua",
     "hero": [
-      "Cattura lo schermo.",
-      "Condividi l’essenziale.",
-      "Salva un ritaglio e riapplicalo con un tocco."
+      "Tutta la chat.",
+      "Un solo screenshot."
     ],
-    "watch": "Guarda la demo di 16 s",
     "favorite": [
       "Preferiti",
       "Ritaglia una volta.",
       "Riutilizza il ritaglio.",
       "Applica ritaglio e annotazioni alle schermate delle stesse dimensioni."
-    ],
-    "choices": [
-      "In alto",
-      "Dettagli",
-      "Pagamento"
     ],
     "crop": [
       "Ritaglio a due dita",
@@ -1447,11 +1356,11 @@ const clipShareLocales = {
     ],
     "history": [
       "Cronologia",
-      "Ritrova le immagini.",
-      "Riprendi le modifiche.",
-      "Riapri dalla cronologia locale le immagini salvate o condivise per modificarle o condividerle di nuovo."
+      "Cambia screenshot.",
+      "Mantieni le modifiche.",
+      "Se apri un nuovo screenshot durante la modifica, la cronologia locale conserva l’immagine precedente con le modifiche, anche prima della condivisione."
     ],
-    "demo": "ClipShare in 16 secondi",
+    "demo": "Acquisizione rapida in 16 secondi",
     "player": [
       "Riproduci",
       "Pausa",
@@ -1503,7 +1412,7 @@ const clipShareLocales = {
     "download": "Scarica su App Store",
     "support": "Assistenza",
     "privacy": "Informativa sulla privacy",
-    "title": "ClipShare · Condividi l’essenziale.",
+    "title": "ClipShare · Screenshot a scorrimento su iPhone",
     "heroAlt": "Ritaglio a due dita · Preferiti",
     "favoriteAlt": [
       "Preferiti · In alto",

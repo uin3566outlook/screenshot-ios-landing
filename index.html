@@ -4,26 +4,26 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#fcfbf7">
-  <meta name="description" content="Crop, mask and mark up iPhone screenshots. Share with Quick Capture without saving to Photos.">
-  <meta property="og:title" content="ClipShare · 摘享" />
-  <meta property="og:description" content="Crop a screenshot, mark what matters, and send it. 在 iPhone 上裁切截圖、標出重點，直接分享。" />
+  <meta name="description" content="Record as you scroll through a chat or webpage to make one long screenshot. Crop, blur names and share without saving to Photos first.">
+  <meta property="og:title" content="ClipShare · Scrolling screenshots for iPhone · 摘享" />
+  <meta property="og:description" content="Turn a chat or webpage into one long screenshot. 整段聊天或网页，截成一张长图。" />
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://clipshare.airapplab.com/" />
-  <meta property="og:image" content="https://clipshare.airapplab.com/assets/clipshare-share-card.jpg?v=2" />
+  <meta property="og:image" content="https://clipshare.airapplab.com/assets/clipshare-share-card.jpg?v=scroll-1" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
-  <meta property="og:image:alt" content="ClipShare · 摘享 — crop, mark up and share a screenshot on iPhone." />
+  <meta property="og:image:alt" content="ClipShare · 摘享 — a long screenshot of a conversation and an enlarged detail." />
   <meta name="twitter:card" content="summary_large_image" />
   <meta name="apple-itunes-app" content="app-id=6819757436" />
   <link rel="canonical" href="https://clipshare.airapplab.com/" />
   <link rel="apple-touch-icon" href="assets/app-icon-008ab77b.png" />
-  <title>ClipShare · Share the point.</title>
+  <title>ClipShare · Scrolling screenshots and quick crops for iPhone</title>
   <link rel="icon" href="icon.png">
-  <link rel="stylesheet" href="style.css?v=focus-1">
-  <script src="player.js?v=focus-1" defer></script>
-  <script src="localize/copy.js?v=focus-1" defer></script>
-  <script src="localize/details.js?v=1.1-14" defer></script>
-  <script src="language.js?v=focus-1" defer></script>
+  <link rel="stylesheet" href="style.css?v=scroll-1">
+  <script src="player.js?v=scroll-1" defer></script>
+  <script src="localize/copy.js?v=scroll-1" defer></script>
+  <script src="localize/details.js?v=scroll-1" defer></script>
+  <script src="language.js?v=scroll-1" defer></script>
   <noscript><style>.menu-button,.locale,.chapters,.demo-intro p{display:none!important}.art{margin-bottom:30px}</style></noscript>
 </head>
 <body id="top">
@@ -31,6 +31,7 @@
     <div class="shell header">
       <a class="brand" href="#main"><img src="icon.png" width="34" height="34" alt=""><span data-i18n="brand">ClipShare</span></a>
       <nav data-i18n-label="nav" aria-label="Page navigation" id="navigation">
+        <a href="#scrolling" data-i18n="more.scroll.label">Scrolling screenshots</a>
         <a href="#demo" data-i18n="more.video">Demo</a>
         <a href="#features" data-i18n="features">Features</a>
         <a href="#faq" data-i18n="more.faq">FAQ</a>
@@ -62,38 +63,54 @@
     <section class="hero" aria-labelledby="title">
       <div class="shell hero-layout">
         <div class="intro">
-          <h1 id="title"><span data-i18n="hero.0">Capture.</span> <em data-i18n="hero.1">Share the point.</em></h1>
-          <p class="lead" data-i18n="more.intro">Crop, mask and mark up iPhone screenshots. Share with Quick Capture without saving to Photos.</p>
+          <div class="release"><bdi>1.1</bdi><span data-i18n="more.scroll.label">Scrolling screenshots</span></div>
+          <h1 id="title"><span data-i18n="hero.0">One long chat.</span> <em data-i18n="hero.1">One screenshot.</em></h1>
+          <p class="lead" data-i18n="more.intro">Record as you scroll through a chat or webpage to make one long screenshot. Crop, blur names and share without saving to Photos first.</p>
           <div class="hero-actions">
             <a class="button primary" data-i18n-label="download" href="https://apps.apple.com/app/id6819757436"><i class="ic Apple" aria-hidden="true"></i><span data-i18n="download">Download on the App Store</span><span class="short" aria-hidden="true">App Store</span></a>
-            <a class="button secondary" href="#demo" data-i18n-label="watch"><i class="ic Play" aria-hidden="true"></i><span data-i18n="more.shortWatch">16-sec demo</span></a>
+            <a class="button secondary" href="#scrolling"><span data-i18n="more.scroll.how">How it works</span><i class="ic ChevronDown" aria-hidden="true"></i></a>
           </div>
           <div class="compatibility"><i class="ic Smartphone" aria-hidden="true"></i><bdi>iOS 17+</bdi><span data-i18n="duo">Compatible with iPhone Duo</span><span data-i18n="more.account">No sign-up</span></div>
         </div>
         <div class="tryout" data-active="top">
-          <div class="art" id="favorite-preview" dir="ltr">
+          <div class="art" id="chat-preview" dir="ltr">
             <div class="phone">
-              <img data-local-media="order" src="media/en/order.webp" width="851" height="1848" alt="" fetchpriority="high">
+              <img data-local-media="scroll-preview" src="media/en/scroll-preview.webp" width="1206" height="2622" data-i18n-alt="more.scroll.preview" alt="Long screenshot preview" fetchpriority="high">
               <div class="focus-window"></div>
             </div>
             <div class="result" aria-live="polite" aria-atomic="true">
-              <div class="clipping"><img data-local-media="order" src="media/en/order.webp" width="851" height="1848" alt="Pickup details" fetchpriority="high"></div>
+              <div class="clipping"><img data-local-media="scroll-preview" src="media/en/scroll-preview.webp" width="1206" height="2622" alt="Train time" fetchpriority="high"></div>
               <span class="grip nw"></span><span class="grip ne"></span><span class="grip sw"></span><span class="grip se"></span>
             </div>
           </div>
-          <div class="favorite-picker" role="group" aria-label="Favorites" data-i18n-label="favorite.0" hidden>
-            <button type="button" data-favorite="top" aria-controls="favorite-preview" aria-pressed="true"><i class="ic TicketCheck" aria-hidden="true"></i><span data-i18n="more.picks.0">Pickup info</span></button>
-            <button type="button" data-favorite="items" aria-controls="favorite-preview" aria-pressed="false"><i class="ic Coffee" aria-hidden="true"></i><span data-i18n="more.picks.1">Items</span></button>
-            <button type="button" data-favorite="bottom" aria-controls="favorite-preview" aria-pressed="false"><i class="ic ReceiptText" aria-hidden="true"></i><span data-i18n="more.picks.2">Payment</span></button>
+          <div class="chat-picker" role="group" aria-label="Long screenshot preview" data-i18n-label="more.scroll.preview" hidden>
+            <button type="button" data-detail="top" aria-controls="chat-preview" aria-pressed="true"><i class="ic TicketCheck" aria-hidden="true"></i><span data-i18n="more.picks.0">Train time</span></button>
+            <button type="button" data-detail="middle" aria-controls="chat-preview" aria-pressed="false"><i class="ic Coffee" aria-hidden="true"></i><span data-i18n="more.picks.1">Breakfast</span></button>
+            <button type="button" data-detail="bottom" aria-controls="chat-preview" aria-pressed="false"><svg aria-hidden="true" class="pin" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M20 10c0 5.5-8 12-8 12S4 15.5 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="2.8"/></svg><span data-i18n="more.picks.2">Meetup</span></button>
           </div>
         </div>
       </div>
     </section>
 
+    <section id="scrolling" class="shell scrolling" aria-labelledby="scrolling-title">
+      <div class="guide">
+        <h2 id="scrolling-title" data-i18n="more.scroll.how">How it works</h2>
+        <ol role="list">
+          <li data-i18n="more.scroll.steps.0">Open Scrolling Screenshot in ClipShare, tap Start Recording and confirm the system prompt.</li>
+          <li data-i18n="more.scroll.steps.1">Switch to the app you want to capture and scroll slowly in one direction.</li>
+          <li data-i18n="more.scroll.steps.2">Stop recording and return to ClipShare. Your iPhone stitches the image together. Double-tap to zoom in, then crop, mark up and share.</li>
+        </ol>
+        <p data-i18n="more.scroll.imports">You can also import a screen recording or select 2–8 overlapping screenshots in order from top to bottom.</p>
+      </div>
+      <div class="recording">
+        <img data-local-media="scroll-record" src="media/en/scroll-record.webp" width="804" height="1748" loading="lazy" decoding="async" data-i18n-alt="more.scroll.record" alt="Scrolling Screenshot">
+      </div>
+    </section>
+
     <section id="demo" class="shell demo" aria-labelledby="demo-title">
       <div class="demo-intro">
-        <h2 id="demo-title" data-i18n="demo">See ClipShare in 16 seconds</h2>
-        <p data-i18n="more.seek">Choose a feature to jump to it.</p>
+        <h2 id="demo-title" data-i18n="demo">Quick Capture in 16 seconds</h2>
+        <p data-i18n="more.seek">Pick a feature to jump to that moment.</p>
         <div class="chapters" role="group" aria-label="Demo chapters" data-i18n-label="player.5">
             <button type="button" data-start="0" aria-current="true" data-i18n="chapters.0">Capture</button>
             <button type="button" data-start="1.88" data-i18n="chapters.1">Crop</button>
@@ -107,7 +124,7 @@
       </div>
       <div class="showcase">
         <div class="film">
-          <video controls muted loop playsinline preload="none" poster="media/en/poster.webp?v=demo-highlights-1" width="1920" height="1200" aria-label="See ClipShare in 16 seconds" data-i18n-label="demo">
+          <video controls muted loop playsinline preload="none" poster="media/en/poster.webp?v=demo-highlights-1" width="1920" height="1200" aria-label="Quick Capture in 16 seconds" data-i18n-label="demo">
             <source src="media/en/demo-mobile.mp4?v=demo-highlights-1" type="video/mp4" media="(max-width: 540px)">
             <source src="media/en/demo.mp4?v=demo-highlights-1" type="video/mp4">
           </video>
@@ -167,8 +184,8 @@
         <article id="history" class="card history">
           <div class="feature-copy">
             <div class="feature-label"><i class="ic History" aria-hidden="true"></i><span data-i18n="history.0">History</span></div>
-            <h3><span data-i18n="history.1">Find past exports.</span> <span data-i18n="history.2">Pick up where you left off.</span></h3>
-            <p><span data-i18n="history.3">Open a saved or shared image from local history to edit or share it again.</span></p>
+            <h3><span data-i18n="history.1">Switch screenshots.</span> <span data-i18n="history.2">Keep your edits.</span></h3>
+            <p><span data-i18n="history.3">Open a new screenshot while editing and the previous image stays in local history with your changes, even if you haven’t shared it.</span></p>
           </div>
           <div class="visual"><img data-local-media="history" src="media/en/history.webp" width="840" height="1236" loading="lazy" decoding="async" data-i18n-alt="historyAlt" alt="Local history with two columns of saved or shared images"></div>
         </article>
@@ -180,24 +197,32 @@
       </div>
       <div class="questions">
         <details open>
-          <summary><span data-i18n="more.qa.0.0">Do I need to set up a shortcut?</span><i class="ic Plus" aria-hidden="true"></i></summary>
-          <p data-i18n="more.qa.0.1">No. Pick an image from Photos, take a photo or paste an image to start editing and sharing.</p>
+          <summary><span data-i18n="more.qa.0.0">Does the recording go into Photos?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.0.1">No. ClipShare uses the video frames only and stitches them together on your iPhone. It deletes the temporary recording after processing or when you discard it.</p>
         </details>
         <details>
-          <summary><span data-i18n="more.qa.1.0">How do I set up Quick Capture?</span><i class="ic Plus" aria-hidden="true"></i></summary>
-          <p data-i18n="more.qa.1.1">In ClipShare, open Settings → Quick Capture. Add the shortcut and run it once to grant permissions. In iPhone Settings, assign it to Back Tap or the Action button on supported models.</p>
+          <summary><span data-i18n="more.qa.1.0">How do I finish a scrolling screenshot later?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.1.1">Reopen ClipShare within 24 hours of stopping the recording to resume a pending capture. If you allow notifications and stay outside the app for about a minute after stopping, your device will remind you once. Recovery also works with notifications off.</p>
         </details>
         <details>
-          <summary><span data-i18n="more.qa.2.0">What happens to my screenshots?</span><i class="ic Plus" aria-hidden="true"></i></summary>
-          <p data-i18n="more.qa.2.1">Quick Capture uses the original temporarily. Sharing does not add it to Photos. Saved or shared results stay in local history. Delete them individually, or let older entries clear automatically when history exceeds 200 MB. In 1.1, opening a new screenshot while editing also saves the previous image with its current edits to local History, even if you never shared or saved it. This includes camera and pasted images. You can delete these entries in History. They do not appear in the widget.</p>
+          <summary><span data-i18n="more.qa.2.0">What counts as a long image?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.2.1">Stitched screenshots and images at least 2.5 times as tall as they are wide export as JPEGs. Regular images export as PNGs.</p>
         </details>
         <details>
           <summary><span data-i18n="more.qa.3.0">What’s free and what does Pro add?</span><i class="ic Plus" aria-hidden="true"></i></summary>
-          <p data-i18n="more.qa.3.1">In 1.0, free exports include branding. From 1.1, regular images are free of branding. Only long images carry a signature and, when space allows, a download QR code. A single Pro purchase removes both. Existing Pro purchases remain valid.</p>
+          <p data-i18n="more.qa.3.1">Regular images export free of branding. Free long images include a ClipShare signature and, when space allows, a download QR code. A one-time Pro purchase removes both. Previous Pro purchases still apply.</p>
         </details>
         <details>
-          <summary><span data-i18n="more.qa.4.0">How do I finish a scrolling screenshot later?</span><i class="ic Plus" aria-hidden="true"></i></summary>
-          <p data-i18n="more.qa.4.1">In 1.1, reopen ClipShare within 24 hours of stopping the recording to resume a pending capture. If you allow notifications and stay outside the app for about a minute after stopping, your device will remind you once. Recovery also works with notifications off.</p>
+          <summary><span data-i18n="more.qa.4.0">What happens to my screenshots?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.4.1">Quick Capture doesn’t automatically save to Photos. Local history keeps images you share or save. If you open a new screenshot while editing, it also keeps the previous image and your changes, including photos you took or pasted. These drafts stay out of the widget. Delete entries anytime, or let ClipShare clear the oldest ones when history exceeds 200 MB.</p>
+        </details>
+        <details>
+          <summary><span data-i18n="more.qa.5.0">Do I need to set up a shortcut?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.5.1">No. Pick an image from Photos, take a photo or paste an image to start editing and sharing.</p>
+        </details>
+        <details>
+          <summary><span data-i18n="more.qa.6.0">How do I set up Quick Capture?</span><i class="ic Plus" aria-hidden="true"></i></summary>
+          <p data-i18n="more.qa.6.1">In ClipShare, open Settings → Quick Capture. Add the shortcut and run it once to grant permissions. In iPhone Settings, assign it to Back Tap or the Action button on supported models.</p>
         </details>
       </div>
     </section>
